@@ -1,4 +1,4 @@
-##Setup
+## Setup
 
 Install Ubuntu 18.04.2 LTS: https://www.ubuntu.com/download/desktop
 
