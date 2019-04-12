@@ -1,1 +1,6 @@
-Welcome to the Rover wiki!
+##Setup
+
+Install Ubuntu 18.04.2 LTS: https://www.ubuntu.com/download/desktop
+
+Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
+
