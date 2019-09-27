@@ -2,13 +2,5 @@ Welcome to the Rover wiki! This page is under construction.
 
 ## Getting started
 * For programming, follow the directions on the [Setup](Setup) page to set up the software development environment.
-
-## How to contribute
-* Create a branch or fork and make your changes
-* Commit and push your changes
-* Submit a pull request to the main master branch
-* The changes will get reviewed and merged
-
-## Contribution guidelines
-* Commits should be linked to an issue (e.g. if the issue number is 24, put #24 at the end of your commit message).
-* Changes should be documented. Put comments in code, discussion in issues, update/create relevant wiki pages.
+* Take a look at the [how to contribute](How-to-contribute) section to get an idea of how we use GitHub.
+* Take a look at the list of [issues](https://github.com/WWU-Robotics-Club/Rover/issues) and find something you'd like to work on
