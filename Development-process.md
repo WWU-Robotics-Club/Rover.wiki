@@ -20,9 +20,15 @@ Todo: test this
 * Make a branch or fork to put your changes on
     - Todo: Why? Branch per issue or per person? Naming conventions? Delete branches after?
 * Make your changes and commit them
-    - Try to make code self explanatory and explain the rest with comments
-    - Todo: coding practices?
-    - Commits should always be linked to an issue, for example if the issue number is 24, put #24 at the end of your commit message. This makes commits show up on the issue's page, and makes it easy to find why changes to code were made. Useful with [git blame](https://git-scm.com/docs/git-blame).
+    - Try to make code readable and self explanatory and explain the rest with comments
+    - Try to follow the generally accepted style for what you are working on
+        - Use 4 spaces for indentation
+        - [git](https://github.com/agis/git-style-guide)
+            - Commits should always be linked to an issue, for example if the issue number is 24, put #24 at the end of your commit message. This makes commits show up on the issue's page, and makes it easy to find why changes to code were made. Useful with [git blame](https://git-scm.com/docs/git-blame).
+        - [Python](http://google.github.io/styleguide/pyguide.html)
+            - Todo: summarize
+        - [C++](https://gist.github.com/lefticus/10191322)
+            - Todo: summarize
 * Push the changes to the branch
 * Update documentation. Previous steps might cover this (comments, commit messages, and issue descriptions) so it might not be needed. Update relevant wiki pages.
 * Submit a pull request to origin master
