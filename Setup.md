@@ -1,7 +1,12 @@
-## Setup
+## Project Setup
 
-Install Ubuntu 18.04.2 LTS: https://www.ubuntu.com/download/desktop
+1. Install Ubuntu 18.04.2 LTS: https://www.ubuntu.com/download/desktop  There are several ways to do this:
+    - [Install in a virtual machine](https://itsfoss.com/install-linux-in-virtualbox/). Lets Ubuntu and windows run at the same time. Runs slower and can be hard to get drivers working.
+    - [Install on bootable USB drive](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0). Useful because you can switch between computers. Requires a fast USB drive.
+    - [Dual boot](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/). Windows and Ubuntu installed on the same drive.
+2. Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
+3. Set up the ROS environment: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 
-Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
-
-Set up the ROS environment: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
+## Software tools
+* git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
+    - or just install [git](https://git-scm.com/downloads)
