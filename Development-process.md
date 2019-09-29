@@ -1,4 +1,4 @@
-## The process
+## The Process
 
 GitHub projects (like our [Rover Project](https://github.com/WWU-Robotics-Club/Rover/projects/1)) are made to support a [KanBan](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban/) type development process (alternatives include agile and waterfall). Basically, it is a way a to organize a project and keep track of work that's being done. Here is how we'll use it:
 
@@ -13,24 +13,27 @@ GitHub projects (like our [Rover Project](https://github.com/WWU-Robotics-Club/R
 
 ## Workflow & Guidelines
 
-This is what a typical workflow for completing an issue looks like, along with some guidelines:
+We will use the [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). This is a way of using git to allow multiple people to work on the same git repository and lets changes be reviewed before they are added to the master branch. Here are the basics of how code gets into the master branch and some guidelines:
 
-Todo: test this
-
-* Make a branch or fork to put your changes on
-    - Todo: Why? Branch per issue or per person? Naming conventions? Delete branches after?
+* Make a branch to put your changes on
+    - Name the branch after what it is for working on, e.g. "issue-15"
+    - Branches can be deleted after they are merged
 * Make your changes and commit them
-    - Try to make code readable and self explanatory and explain the rest with comments
-    - Try to follow the generally accepted style for what you are working on
-        - Use 4 spaces for indentation
-        - [git](https://github.com/agis/git-style-guide)
-            - Commits should always be linked to an issue, for example if the issue number is 24, put #24 at the end of your commit message. This makes commits show up on the issue's page, and makes it easy to find why changes to code were made. Useful with [git blame](https://git-scm.com/docs/git-blame).
-        - [Python](http://google.github.io/styleguide/pyguide.html)
-            - Todo: summarize
-        - [C++](https://gist.github.com/lefticus/10191322)
-            - Todo: summarize
+    - Commits should always be linked to an issue, for example if the issue number is 24, put #24 at the end of your commit message. This makes commits show up on the issue's page, and makes it easy to find why changes to code were made. Useful with [git blame](https://git-scm.com/docs/git-blame).
+    - Each commit should be for a single issue or logical change. See [this page](https://github.com/agis/git-style-guide#commits) for more info.
 * Push the changes to the branch
+    - Do this often so you have a backup of your code and other people can see it
 * Update documentation. Previous steps might cover this (comments, commit messages, and issue descriptions) so it might not be needed. Update relevant wiki pages.
 * Submit a pull request to origin master
-    - Todo: how?
 * The changes will get reviewed and merged
+
+The [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) page has a step by step example of this process in action. The [git style guide](https://github.com/agis/git-style-guide#table-of-contents) is a good reference good and bad git practices.
+
+## Coding Style
+- Try to make code readable and self explanatory and explain the rest with comments
+- Try to follow the generally accepted style for what you are working on
+    - Use 4 spaces for indentation
+    - [Python](http://google.github.io/styleguide/pyguide.html)
+        - Todo: summarize
+    - [C++](https://gist.github.com/lefticus/10191322)
+        - Todo: summarize
