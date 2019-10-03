@@ -3,7 +3,9 @@
 1. Install Ubuntu 18.04.2 LTS: https://www.ubuntu.com/download/desktop  There are several ways to do this:
     - [Install in a virtual machine](https://itsfoss.com/install-linux-in-virtualbox/). Lets Ubuntu and windows run at the same time. Runs slower and can be hard to get drivers working.
     - [Install on bootable USB drive](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0). Useful because you can switch between computers. Requires a fast USB drive.
+    - [Boot from USB drive in virtual machine](https://www.howtogeek.com/187721/how-to-boot-from-a-usb-drive-in-virtualbox/). Combination of the previous 2.
     - [Dual boot](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/). Windows and Ubuntu installed on the same drive.
+    - [Install ROS in a Docker container](http://wiki.ros.org/docker/Tutorials/Docker). Might be useful if you already have Ubuntu.
 2. Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
 3. Set up the ROS environment: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 
