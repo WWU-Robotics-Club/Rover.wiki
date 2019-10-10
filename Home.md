@@ -19,3 +19,4 @@ Welcome to the Rover wiki! This page is under construction.
 * Be able to navigate elevators
 * Deliver things to different rooms
 * Be tour guide
+* Have web interface for interacting with or summoning the robot
