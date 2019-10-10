@@ -20,3 +20,4 @@ Electronics:
 * L298n motor drivers https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/
 * BTS7960B motor drivers https://www.aliexpress.com/item/32647125360.html
 * 3S BMS modules https://www.aliexpress.com/item/32961705432.html  ,  https://www.aliexpress.com/item/1000005493981.html
+* 3S 4000mAh battery with XT-60 connectors
