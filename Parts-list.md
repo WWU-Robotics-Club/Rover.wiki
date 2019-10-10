@@ -1,3 +1,8 @@
+Potential parts:
+* robot kit https://www.amazon.com/gp/product/B07PRW11VR
+* Intel realsense tracking camera https://www.intelrealsense.com/tracking-camera-t265/
+* Intel realsense depth camera https://www.intelrealsense.com/depth-camera-d435/
+
 List of parts we have (incomplete):
 
 Mechanical parts:
