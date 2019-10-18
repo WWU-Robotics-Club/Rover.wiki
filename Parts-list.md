@@ -14,6 +14,7 @@ Computers/microcontrollers:
 * https://store.arduino.cc/usa/arduino-nano
 * https://store.arduino.cc/usa/arduino-uno-rev3
 * mini pc: https://www.aliexpress.com/item/33022648537.html
+    - Benchmarks: https://www.userbenchmark.com/UserRun/21029558 , https://www.userbenchmark.com/UserRun/21029645
 
 Sensors:
 * Laser range finders https://www.aliexpress.com/item/32853594094.html
