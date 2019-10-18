@@ -6,8 +6,11 @@
     - [Boot from USB drive in virtual machine](https://www.howtogeek.com/187721/how-to-boot-from-a-usb-drive-in-virtualbox/). Combination of the previous 2.
     - [Dual boot](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/). Windows and Ubuntu installed on the same drive.
     - [Install ROS in a Docker container](http://wiki.ros.org/docker/Tutorials/Docker). Might be useful if you already have Ubuntu.
-2. Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
-3. Set up the ROS environment: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
+2. Install git `sudo apt install git`
+3. Clone this repository `git clone https://github.com/WWU-Robotics-Club/Rover.git`
+4. Run the setup script `cd Rover && setup.sh`
+3. Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
+4. Set up the ROS environment: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 
 ## Software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
