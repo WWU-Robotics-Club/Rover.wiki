@@ -1,9 +1,10 @@
 Potentially useful links
 
 ## Tutorials
-https://youtube.com/watch?v=xgLETnSMMYA&list=PLSzYQGCXRW1HLWHdJ7ehZPA-nn7R9UKPa
+- https://youtube.com/watch?v=xgLETnSMMYA&list=PLSzYQGCXRW1HLWHdJ7ehZPA-nn7R9UKPa
+- http://wiki.ros.org/ROS/Tutorials
+- http://wiki.ros.org/catkin/Tutorials
 
-http://wiki.ros.org/ROS/Tutorials
-
-http://wiki.ros.org/catkin/Tutorials
-
+ROS Melodic with python 3:
+- https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674
+- https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html
