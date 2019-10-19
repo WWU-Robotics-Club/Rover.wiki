@@ -9,8 +9,7 @@
 2. Install git `sudo apt install git`
 3. Clone this repository `git clone https://github.com/WWU-Robotics-Club/Rover.git`
 4. Run the setup script `cd Rover && setup.sh`
-3. Install ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
-4. Set up the ROS environment: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
+    - Installs ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
 
 ## Software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
