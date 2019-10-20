@@ -8,7 +8,7 @@ GitHub projects (like our [Rover Project](https://github.com/WWU-Robotics-Club/R
 * When we decide to work on an issue, it is added to the [project board](https://github.com/WWU-Robotics-Club/Rover/projects/1). This makes it easy to keep track of what everyone is doing and what needs to happen next.
     - Move issues between columns on the board as appropriate
     - Assign yourself to an issue while working it
-    - Use comments on the issue for relevant discussion. User can be tagged (e.g. @johndoe) or other issues linked (e.g. #7)
+    - Use comments on the issue for relevant discussion. User can be tagged (e.g. @johndoe) or other issues linked (e.g. #7 or WWU-Robotics-Club/Rover#4 if in another repository)
 * After all work is finished and reviewed for an issue, it is marked as closed and taken off the board.
 
 ## Workflow & Guidelines
