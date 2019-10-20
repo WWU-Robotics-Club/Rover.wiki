@@ -33,6 +33,7 @@ The [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-
 - Try to make code readable and self explanatory and explain the rest with comments
 - Try to follow the generally accepted style for what you are working on
     - Use 4 spaces for indentation
+        - Exception: use 2 spaces in Arduino code
     - [Python](http://google.github.io/styleguide/pyguide.html)
         - Todo: summarize
     - [C++](https://gist.github.com/lefticus/10191322)
