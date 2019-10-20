@@ -8,9 +8,11 @@
     - [Install ROS in a Docker container](http://wiki.ros.org/docker/Tutorials/Docker). Might be useful if you already have Ubuntu.
 2. Install git `sudo apt install git`
 3. Clone this repository `git clone https://github.com/WWU-Robotics-Club/Rover.git`
-4. Run the setup script `cd Rover && setup.sh`
+4. Run the installation script `cd Rover && install.sh`
     - Installs ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
+    - Installs Arduino IDE: https://www.arduino.cc/en/guide/linux
+    - Installs Teensyduino (have to manually click through installer): https://www.pjrc.com/teensy/td_download.html
 
-## Software tools
+## Useful software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
     - or just install [git](https://git-scm.com/downloads)
