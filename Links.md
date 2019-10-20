@@ -8,6 +8,8 @@ Potentially useful links
 
 ###  Code examples
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
+- https://github.com/nasa-jpl/open-source-rover/tree/master/Software
+- https://github.com/nasa-jpl/osr-rover-code
 
 ROS Melodic with python 3:
 - https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674
