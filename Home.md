@@ -27,7 +27,7 @@ Ideas
 * Computer vision
     * Maybe SLAM
 * ROS framework
-* First application will be docking and charging
+* First application will be docking and charging and obstacle avoidance
     * Where will it charge
     * Don't be too conspicuous
 
