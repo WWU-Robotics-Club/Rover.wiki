@@ -20,3 +20,14 @@ Welcome to the Rover wiki! This page is under construction.
 * Deliver things to different rooms
 * Be tour guide
 * Have web interface for interacting with or summoning the robot
+
+
+Ideas
+* Mobile platform for robotics club
+* Charging
+    * Where will it charge
+    * Don't be too conspicuous
+* 
+* What is its location and range
+* Mock up what charging station will look like
+* Demo application could be running away from people
