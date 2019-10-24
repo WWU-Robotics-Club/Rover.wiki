@@ -34,3 +34,4 @@ Ideas
 * What is its location and range
 * Mock up what charging station will look like
 * Demo application could be running away from people
+* Safety
