@@ -23,11 +23,14 @@ Welcome to the Rover wiki! This page is under construction.
 
 
 Ideas
-* Mobile platform for robotics club
-* Charging
+* Hardware and software framework for Robotics Club
+* Computer vision
+    * Maybe SLAM
+* ROS framework
+* First application will be docking and charging
     * Where will it charge
     * Don't be too conspicuous
-* 
+
 * What is its location and range
 * Mock up what charging station will look like
 * Demo application could be running away from people
