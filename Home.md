@@ -10,27 +10,27 @@ Welcome to the Rover wiki! This page is under construction.
 ### Core:
 * Make a robot that can drive
 * Make the robot find docking station or outlet and charge itself
-### Hopefully
+* Create software framework for future additions
+    - ROS
+    - Computer vision
+### Stretch
 * Make it avoid obstacles and have some navigation ability
 * Make it look nice
-* Add display for interaction
-### Maybe
-* Map out and navigate surroundings
+* Add display or website for interaction
+* Map out and navigate surroundings (SLAM)
+### Future
 * Be able to navigate elevators
 * Deliver things to different rooms
 * Be tour guide
-* Have web interface for interacting with or summoning the robot
 
 
-Ideas
+### Ideas
 * Hardware and software framework for Robotics Club
-* Computer vision
-    * Maybe SLAM
-* ROS framework
 * First application will be docking and charging and obstacle avoidance
     * Where will it charge
     * Don't be too conspicuous
 
+### Misc questions
 * What is its location and range
 * Mock up what charging station will look like
 * Demo application could be running away from people
