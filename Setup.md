@@ -12,6 +12,7 @@
     - Installs ROS Melodic: http://wiki.ros.org/melodic/Installation/Ubuntu
     - Installs Arduino IDE: https://www.arduino.cc/en/guide/linux
     - Installs Teensyduino (have to manually click through installer): https://www.pjrc.com/teensy/td_download.html
+5. Install rosserial arduino library http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
 
 ## Useful software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
