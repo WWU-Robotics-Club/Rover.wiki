@@ -6,6 +6,7 @@ Potentially useful links
 - http://wiki.ros.org/catkin/Tutorials
 - http://wiki.ros.org/rosserial_arduino/Tutorials.
 - https://www.docker.com/sites/default/files/UseCase/RA_CI%20with%20Docker_08.25.2015.pdf
+- https://jarisafi.wordpress.com/2018/01/17/how-i-use-docker-for-robotics-development/
 
 ###  Code examples
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
