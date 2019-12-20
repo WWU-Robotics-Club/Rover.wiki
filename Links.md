@@ -10,6 +10,7 @@ Potentially useful links
 - https://tuw-cpsg.github.io/tutorials/docker-ros/
 - https://docs.docker.com/get-started/
 - https://forums.docker.com/t/using-docker-in-a-dockerized-jenkins-container/322/11
+- https://docs.docker.com/install/linux/docker-ce/ubuntu
 
 ###  Code examples
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
