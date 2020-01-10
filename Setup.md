@@ -15,6 +15,10 @@
 5. Install rosserial arduino library http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
 6. Install the "PID" library by Brett Beauregard in the Arduino IDE by going to Sketch > Include Library > Manage Libraries...
 
+## Jenkins setup
+1. Run the `jenkins-setup.sh` script
+2. Navigate to localhost:8080 and follow the instructions there. The default setup works fine.
+
 ## Useful software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
     - or just install [git](https://git-scm.com/downloads)
