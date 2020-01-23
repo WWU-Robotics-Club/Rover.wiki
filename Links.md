@@ -6,6 +6,12 @@ Potentially useful links
 - http://wiki.ros.org/catkin/Tutorials
 - http://wiki.ros.org/rosserial_arduino/Tutorials
 
+### Jenkins
+- https://github.com/KostyaSha/github-integration-plugin/blob/master/docs/Configuration.adoc
+- https://stackoverflow.com/questions/14274293/show-current-state-of-jenkins-build-on-github-repo/26910986#26910986
+- https://smee.io/
+- https://wiki.jenkins.io/display/JENKINS/Github+Plugin
+
 ### Docker
 - https://www.docker.com/sites/default/files/UseCase/RA_CI%20with%20Docker_08.25.2015.pdf
 - https://jarisafi.wordpress.com/2018/01/17/how-i-use-docker-for-robotics-development/
