@@ -13,6 +13,7 @@ Potentially useful links
 - https://wiki.jenkins.io/display/JENKINS/Github+Plugin
 - https://jenkins.io/blog/2019/01/07/webhook-firewalls/
 - https://stackoverflow.com/questions/43758656/jenkins-pipeline-job-isnt-triggered-on-github-push
+- https://wiki.jenkins.io/display/JENKINS/GitHub+pull+request+builder+plugin
 - https://cwiki.apache.org/confluence/display/OPENWHISK/How+to+make+Jenkins+pipeline+jobs+triggered+by+pull+requests+for+Apache+projects
 
 ### Docker
