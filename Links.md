@@ -11,6 +11,7 @@ Potentially useful links
 - https://stackoverflow.com/questions/14274293/show-current-state-of-jenkins-build-on-github-repo/26910986#26910986
 - https://smee.io/
 - https://wiki.jenkins.io/display/JENKINS/Github+Plugin
+- https://jenkins.io/blog/2019/01/07/webhook-firewalls/
 
 ### Docker
 - https://www.docker.com/sites/default/files/UseCase/RA_CI%20with%20Docker_08.25.2015.pdf
