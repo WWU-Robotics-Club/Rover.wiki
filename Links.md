@@ -15,6 +15,7 @@ Potentially useful links
 - https://stackoverflow.com/questions/43758656/jenkins-pipeline-job-isnt-triggered-on-github-push
 - https://wiki.jenkins.io/display/JENKINS/GitHub+pull+request+builder+plugin
 - https://cwiki.apache.org/confluence/display/OPENWHISK/How+to+make+Jenkins+pipeline+jobs+triggered+by+pull+requests+for+Apache+projects
+- https://docs.cloudbees.com/docs/admin-resources/latest/plugins/github-branch-source
 
 ### Docker
 - https://www.docker.com/sites/default/files/UseCase/RA_CI%20with%20Docker_08.25.2015.pdf
