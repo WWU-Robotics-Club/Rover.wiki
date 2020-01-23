@@ -12,7 +12,7 @@ Potentially useful links
 - https://smee.io/
 - https://wiki.jenkins.io/display/JENKINS/Github+Plugin
 - https://jenkins.io/blog/2019/01/07/webhook-firewalls/
-
+- https://stackoverflow.com/questions/43758656/jenkins-pipeline-job-isnt-triggered-on-github-push
 ### Docker
 - https://www.docker.com/sites/default/files/UseCase/RA_CI%20with%20Docker_08.25.2015.pdf
 - https://jarisafi.wordpress.com/2018/01/17/how-i-use-docker-for-robotics-development/
