@@ -15,16 +15,6 @@
 5. Install rosserial arduino library http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup
 6. Install the "PID" library by Brett Beauregard in the Arduino IDE by going to Sketch > Include Library > Manage Libraries...
 
-## Jenkins setup
-1. Run the `jenkins-setup.sh` script
-2. Navigate to localhost:8080 and follow the instructions there. The default setup works fine.
-3. Optional: set up dynamic dns. This is how to set it up to route a domain to your local ip. First enable dynamic dns for your domain and add an A record for dynamic dns to modify.
-4. Install ddclient `sudo apt-get install ddclient -y`
-5. Enter the configuration if you know it ([namecheap's example](https://www.namecheap.com/support/knowledgebase/article.aspx/583/11/how-do-i-configure-ddclient)). Guess if you don't know.
-6. Edit the configuration file `sudo nano /etc/ddclient.conf`. Edit most fields to match instructions from your dns provider, there are a lot of tutorials for this so I'll skip that. To make it use the local ip, the "use" line should be `use if, if=wlp1s0` or similar. This makes check the wifi interface's ip instead of getting the public ip by asking some website. View available interfaces with the `ifconfig` command.
-7. Restart ddclient `sudo /etc/init.d/ddclient restart`
-8. Hopefully you should be able to access jenkins at your.domain.com:8080 or similar when you are on the same network.
-
 ## Useful software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
     - or just install [git](https://git-scm.com/downloads)
