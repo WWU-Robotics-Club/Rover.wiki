@@ -21,3 +21,15 @@ sudo apt-get -y install jenkins
 6. Edit the configuration file `sudo nano /etc/ddclient.conf`. Edit most fields to match instructions from your dns provider, there are a lot of tutorials for this so I'll skip that. To make it use the local ip, the "use" line should be `use if, if=wlp1s0` or similar. This makes check the wifi interface's ip instead of getting the public ip by asking some website. View available interfaces with the `ifconfig` command.
 7. Restart ddclient `sudo /etc/init.d/ddclient restart`
 8. Hopefully you should be able to access jenkins at your.domain.com:8080 or similar when you are on the same network.
+
+## Automatic Builds
+
+Jenkins can be configured to run a build when a commit is pushed to github or pull requests are made. I didn't get this working fully but there are tutorials on this. To get github webhooks to a PC not publicly accessible, you can use a service like https://smee.io/ . Create a channel there, make that the github webhook destination, and run smee on the local machine.
+Installation:
+```
+sudo apt-get install nodejs-dev node-gyp libssl1.0-dev
+sudo apt-get install npm
+sudo npm install -g smee-client
+```
+Start smee:
+`smee --url https://smee.io/yourchannelhere --path /github-webhook/ --port 8080`
