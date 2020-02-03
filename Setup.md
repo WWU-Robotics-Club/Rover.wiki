@@ -18,3 +18,9 @@
 ## Useful software tools
 * git GUI such as [SmartGit](https://www.syntevo.com/smartgit/download/) or [GitKraken](https://www.gitkraken.com/download)
     - or just install [git](https://git-scm.com/downloads)
+
+## Rover PC Setup
+
+1. Install docker
+2. Install the GitLab runner. https://docs.gitlab.com/runner/install/linux-repository.html
+3. Register the runner with GitLab as a shell executor. Give it the rover_remote tag. https://docs.gitlab.com/runner/register/index.html
