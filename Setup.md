@@ -21,6 +21,6 @@
 
 ## Rover PC Setup
 
-1. Install docker
-2. Install the GitLab runner. https://docs.gitlab.com/runner/install/linux-repository.html
-3. Register the runner with GitLab as a shell executor. Give it the rover_remote tag. https://docs.gitlab.com/runner/register/index.html
+1. [Install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script)
+2. [Install the GitLab runner](https://docs.gitlab.com/runner/install/linux-repository.html)
+3. [Register the runner](https://docs.gitlab.com/runner/register/index.html) with GitLab as a shell executor. Give it the rover_remote tag.
