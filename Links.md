@@ -42,3 +42,11 @@ ROS Melodic with python 3:
 - https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html
 - http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality
 - https://msadowski.github.io/ros-web-tutorial-pt1/
+
+## Command line arduino programming
+- https://askubuntu.com/questions/741760/is-it-possible-to-turn-off-a-specific-usb-port-so-it-doesnt-accept-any-device
+- https://www.pjrc.com/teensy/loader_cli.html
+- https://github.com/arduino/arduino-cli
+- https://platformio.org/
+- https://docs.platformio.org/en/latest/plus/unit-testing.html
+- https://docs.platformio.org/en/latest/boards/teensy/teensy31.html
