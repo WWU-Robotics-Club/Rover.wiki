@@ -25,6 +25,7 @@ Potentially useful links
 - https://forums.docker.com/t/using-docker-in-a-dockerized-jenkins-container/322/11
 - https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
 - https://dev.to/lasatadevi/docker-cmd-vs-entrypoint-34e0
+- http://wiki.ros.org/docker/Tutorials
 
 ###  Code examples
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
