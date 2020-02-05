@@ -1,3 +1,5 @@
+Todo: decide what to do with this page. We switched away from Jenkins to GitLab.
+
 ## Jenkins setup
 1. Run these commands:
 ```
