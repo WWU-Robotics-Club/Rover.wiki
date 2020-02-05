@@ -11,6 +11,7 @@ Welcome to the Rover wiki! This page is under construction.
 * Make a robot that can drive and avoid obstacles
 * Make the robot find docking station or outlet and charge itself
 * Create software framework for future additions
+    - Automated build and deployment system
     - ROS
     - Computer vision
 ### Stretch
