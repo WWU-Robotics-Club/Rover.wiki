@@ -24,4 +24,4 @@
 1. [Install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script)
 2. [Install docker compose](https://docs.docker.com/compose/install/)
 3. [Install the GitLab runner](https://docs.gitlab.com/runner/install/linux-repository.html)
-4. [Register the runner](https://docs.gitlab.com/runner/register/index.html) with GitLab as a shell executor. Give it the rover_remote tag.
+4. [Register the runner](https://docs.gitlab.com/runner/install/linux-repository.html) as a shell executor and give it the rover_remote tag. Be sure to give it docker permissions. [Another page on registering a runner](https://docs.gitlab.com/runner/register/index.html). Get the url and token from the repository Settings > CI/CD > Runners page.
