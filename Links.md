@@ -51,3 +51,9 @@ ROS Melodic with python 3:
 - https://platformio.org/
 - https://docs.platformio.org/en/latest/plus/unit-testing.html
 - https://docs.platformio.org/en/latest/boards/teensy/teensy31.html
+
+## Intel Realsense
+- https://github.com/IntelRealSense/librealsense/blob/master/wrappers/python/examples/t265_stereo.py
+- https://github.com/IntelRealSense/librealsense/blob/master/doc/t265.md
+- https://github.com/IntelRealSense/realsense-ros
+- https://github.com/IntelRealSense/librealsense/
