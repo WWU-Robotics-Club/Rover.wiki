@@ -57,3 +57,4 @@ ROS Melodic with python 3:
 - https://github.com/IntelRealSense/librealsense/blob/master/doc/t265.md
 - https://github.com/IntelRealSense/realsense-ros
 - https://github.com/IntelRealSense/librealsense/
+- https://github.com/edowson/docker-intel/blob/master/realsense/ubuntu/xenial/librealsense/Dockerfile
