@@ -3,15 +3,16 @@ Welcome to the Rover wiki!
 ## Getting started
 * For programming, follow the directions on the [Setup](Setup) page to set up the software development environment.
 * Take a look at the [Development process](Development-process) section to get an idea of how we use GitHub.
-* Take a look at the [todos](https://github.com/WWU-Robotics-Club/Rover/projects/1) or list of [issues](https://github.com/WWU-Robotics-Club/Rover/issues) and find something you'd like to work on
+* Take a look at the [todos](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/boards/35) or list of [issues](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/issues) and find something you'd like to work on
 
 ## Robot component documentation
 ### Software
-- [Build system](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/wikis/Build-system)
-- [ROS](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/wikis/ROS)
-- Arduino
+- [Build system](Build-system)
+- [Docker](Docker)
+- [ROS](ROS)
 ### Hardware
-- [Battery systems](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/wikis/Battery-Systems)
+- [Battery systems](Battery-Systems)
+- [Motors and motor controller](Motors)
 
 ## Project Goals
 ### Core:
