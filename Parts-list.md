@@ -27,4 +27,4 @@ Electronics:
 * BTS7960B motor drivers https://www.aliexpress.com/item/32647125360.html
 * 3S BMS modules https://www.aliexpress.com/item/32961705432.html  ,  https://www.aliexpress.com/item/1000005493981.html
 * 3S 4000mAh battery with XT-60 connectors
-* 12v Wireless Charging Module https://www.amazon.com/gp/product/B07VZZR4ZK
+* 12v Wireless Charging Module https://www.amazon.com/gp/product/B07VZZR4ZK/
