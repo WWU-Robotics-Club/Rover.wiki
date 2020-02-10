@@ -31,7 +31,7 @@ Potentially useful links
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
 - https://github.com/nasa-jpl/open-source-rover/tree/master/Software
 - https://github.com/nasa-jpl/osr-rover-code
-
+- https://forum.pjrc.com/threads/26803-Hardware-Quadrature-Code-for-Teensy-3-x
 
 ## Other projects:
 - https://github.com/stuartpittaway/diyBMSv4
