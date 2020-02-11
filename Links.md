@@ -36,6 +36,7 @@ Potentially useful links
 
 ## Other projects:
 - https://github.com/stuartpittaway/diyBMSv4
+- http://ldsrc.blogspot.com/2016/03/measuring-current-and-voltage-using-3dr.html
 
 ## ROS
 - http://robotwebtools.org/
