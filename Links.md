@@ -39,10 +39,11 @@ Potentially useful links
 - http://ldsrc.blogspot.com/2016/03/measuring-current-and-voltage-using-3dr.html
 
 ## ROS
-- http://robotwebtools.org/
 ROS Melodic with python 3:
 - https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674
 - https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html
+ROS web tools
+- http://robotwebtools.org/
 - http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality
 - https://msadowski.github.io/ros-web-tutorial-pt1/
 
@@ -60,3 +61,4 @@ ROS Melodic with python 3:
 - https://github.com/IntelRealSense/realsense-ros
 - https://github.com/IntelRealSense/librealsense/
 - https://github.com/edowson/docker-intel/blob/master/realsense/ubuntu/xenial/librealsense/Dockerfile
+- about weird warning https://github.com/IntelRealSense/realsense-ros/issues/334
