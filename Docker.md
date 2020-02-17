@@ -2,10 +2,13 @@
 
 The configuration is stored in the [Dockerfile](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/master/Dockerfile) and is more or less just an install script. The most important thing to note that it is built on top [an image with ROS already installed](https://hub.docker.com/r/osrf/ros/). That shortens the dockerfile significantly.
 
-There are a lot of parameters that can be used to start a docker container, especially when multiple containers are running. We use [docker compose](https://docs.docker.com/compose/) to manage this. All the parameters are stored in [docker-compose.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/caleb/docker-compose.yml). Starting it is as simple as running `docker-compose up`.
+There are a lot of parameters that can be used to start a docker container, especially when multiple containers are running. We use [docker compose](https://docs.docker.com/compose/) to manage this. All the parameters are stored in [docker-compose.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/caleb/docker-compose.yml). This handles stuff like which ports are passed through and what USB ports the container will have access to. Starting everything is as simple as running `docker-compose up`.
 
 Some useful docker commands:
 
+[Updating the GitLab docker image](Build-system#updating-the-gitlab-docker-image)
+
+Misc:
 ```
 # create the docker image
 sudo docker image build -t rover:1.0 .
