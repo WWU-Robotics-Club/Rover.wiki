@@ -3,7 +3,21 @@ This image shows the general process:
 
 ![build-system](uploads/16cf56cdbea2ed6ecc1671adc9464c78/build-system.png)
 
+After pushing a change to GitLab, it will run any pipelines/jobs defined in the [gitlab-ci.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/master/.gitlab-ci.yml) file [documentation](https://docs.gitlab.com/ee/ci/yaml/). Each job in a stage must complete (unless it has the allow_failure parameter) before the next stage starts. Which "runner" or machine the jobs run on is determined by the tags they have. In this case, the GitLab runner on the rover has the "rover_remote" tag. 
+
+The shared CS department runner has the docker tag and is a [docker executor](https://docs.gitlab.com/runner/executors/docker.html), meaning all the commands run in it are done in a docker container. The docker image it uses is set by the image: line at the top if the gitlab-ci.yml file. In this case, it uses an image hosted on GitLab's [container registry](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/container_registry) and currently needs to be [manually updated](Build-system#updating-the-gitlab-docker-image) because docker-in-docker is disabled on the CS department runner and would be fairly time consuming for the rover runner to upload.
+
+The rover runner uses a [shell executor](https://docs.gitlab.com/runner/executors/shell.html). The two main things the rover runner needs to do to update are rebuild/restart its docker image(s) and program any microcontrollers. The [docker configuration](Docker) handles which containers to start and what scripts to run when they start. See the [ROS page](ROS) for how the ROS startup works.
+
+## Microcontroller programming
+
+Arduino programming is done with [PlatformIO](https://docs.platformio.org/en/latest/) because it is easy to use from the command line and automates a lot of setup. Any Arduino code can be switched to ported to PlatformIO by changing the folder structure a little and adding a platformio.ini file. See the [motor controller repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for an example. From the command line the code can be compiled and uploaded by installing PlatformIO and running `platformio run --target upload`. It also supports easy [unit testing](https://docs.platformio.org/en/latest/plus/unit-testing.html), even on a host machine.
+
+To upload to Teensy from command line using the Arduino tools would require installing the [Arduino CLI](https://github.com/arduino/arduino-cli), [AVR gcc packages], and setting up [Make](https://github.com/PaulStoffregen/cores/blob/master/teensy3/Makefile), and the [Teensyloader CLI](https://www.pjrc.com/teensy/loader_cli.html). Unit testing would be even more work to set up.
+
 ## Updating the GitLab docker image
+
+The docker [container registry](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/container_registry) image should be updated when changes are made to the dockerfile.
 
 1. `docker login gitlab.cs.wallawalla.edu:5050`
 2. `docker build -t gitlab.cs.wallawalla.edu:5050/robotics-club/rover .`
