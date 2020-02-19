@@ -1,5 +1,11 @@
 [ROS](http://wiki.ros.org/) is an open-source operating system and a software framework for robots. ROS performs like an expected operating system and provides many tools and libraries for developing the robot that is wanted. ROS has many useful tutorials that can be used to start working on a robot. Here below is some of the tutorials used for this project.
 
+## How ROS is set up
+
+ROS is installed on the docker image we use or can be installed manually on Ubuntu. See [Docker](Docker) or [Setup](Setup).
+
+The `ROS` folder of this repository is a catkin workspace (many tutorials use the name catkin_ws instead of ROS). Packages are put or created in the `ROS/src` folder. The package can be built by running `catkin_make`. If that doesn't work, you might need to source (run) the ROS setup file. See the [Creating a ROS Package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage) tutorial for how to do all these steps.
+
 ## Packages
 
 - rover_core - Our package.
