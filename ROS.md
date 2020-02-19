@@ -4,7 +4,7 @@
 
 ROS is installed on the docker image we use or can be installed manually on Ubuntu. See [Docker](Docker) or [Setup](Setup).
 
-The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/catkin/workspaces) (many tutorials use the name catkin_ws instead of ROS). Catkin is a tool like cmake used to build everything in the workspace. Packages are put or created in the `ROS/src` folder. The package can be built by running `catkin_make`. If that doesn't work, you might need to source (run) the ROS setup file. See the [Creating a ROS Package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage) tutorial for how to do all these steps.
+The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/catkin/workspaces) (many tutorials use the name catkin_ws instead of ROS). Catkin is a tool like cmake used to build everything in the workspace. Packages are put or created in the `ROS/src` folder. Packages contain the code defines topics and nodes. Everything in the workspace can be built by running `catkin_make`. If that doesn't work, you might need to source (run) the ROS setup file. See the [Create a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace) and [Creating a ROS Package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage) tutorials for how to do all these steps.
 
 ## Packages
 
