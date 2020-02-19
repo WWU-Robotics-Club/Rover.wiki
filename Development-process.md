@@ -1,15 +1,15 @@
 ## The Process
 
-GitHub projects (like our [Rover Project](https://github.com/WWU-Robotics-Club/Rover/projects/1)) are made to support a [KanBan](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban/) type development process (alternatives include agile and waterfall). Basically, it is a way a to organize a project and keep track of work that's being done. Here is how we'll use it:
+GitLab or GitHub projects (like our [Rover Project](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/boards/35)  support a [KanBan](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban/) type development process (alternatives include agile and waterfall). Basically, it is a way a to organize a project and keep track of work that's being done. Here is how we'll use it:
 
-* Everything that needs to be done is turned into an [issue](https://github.com/WWU-Robotics-Club/Rover/issues). That list of issues is the called the backlog.
+* Everything that needs to be done is turned into an [issue](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/issues). That list of issues is the called the backlog.
     - Issues can be tasks, bugs, requests, etc
-    - Issues are grouped into larger [milestones](https://github.com/WWU-Robotics-Club/Rover/milestones)
-* When we decide to work on an issue, it is added to the [project board](https://github.com/WWU-Robotics-Club/Rover/projects/1). This makes it easy to keep track of what everyone is doing and what needs to happen next.
+    - Issues are grouped into larger [milestones](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/milestones)
+* When we decide to work on an issue, it is added to the [project board](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/boards/35). This makes it easy to keep track of what everyone is doing and what needs to happen next.
     - Move issues between columns on the board as appropriate
     - Assign yourself to an issue while working it
-    - Use comments on the issue for relevant discussion. User can be tagged (e.g. @johndoe) or other issues linked (e.g. #7 or WWU-Robotics-Club/Rover#4 if in another repository)
-* After all work is finished and reviewed for an issue, it is marked as closed and taken off the board.
+    - Use comments on the issue for relevant discussion. User can be tagged (e.g. @johndoe) or other issues linked (e.g. #7)
+    - When an issue is complete, put it in the review column and let someone else check and close it.
 
 ## Workflow & Guidelines
 
