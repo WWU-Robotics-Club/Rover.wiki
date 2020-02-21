@@ -48,6 +48,9 @@ ROS web tools
 - https://github.com/RobotWebTools/rosbridge_suite
 - http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality
 - https://msadowski.github.io/ros-web-tutorial-pt1/
+- http://iguanatronics.com/simple-tutorial-on-rosbridge-and-roslibjs/
+- rosbridge_server file with parameters: http://iguanatronics.com/simple-tutorial-on-rosbridge-and-roslibjs/
+- file that exposes parts of the rosapi
 Testing:
 - http://wiki.ros.org/rostest
 - Example: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosbridge_library/test/internal
