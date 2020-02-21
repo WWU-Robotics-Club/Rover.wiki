@@ -21,13 +21,15 @@ The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/
 ## Topics
 
 *  wheel_velocity
-    *  publisher: navigation
-    *  subscriber: wheels
-    *  type: String of 4 velocities in revolutions/s separated by commas. Example: "1.0,3.4,0.9,3.2"
+    *  Publisher: navigation
+    *  Subscriber: wheels
+    *  Type: String of 4 velocities in revolutions/s separated by commas. Example: "1.0,3.4,0.9,3.2"
+    *  Description: Set the target velocity of each of the robot's wheels
 *  wheel_position
-    *  publisher: wheels
-    *  subscriber: navigation
-    *  type: String of 4 positions in revolutions since start separated by commas. Example: "10,120,400,40"
+    *  Publisher: wheels
+    *  Subscriber: navigation
+    *  Type: String of 4 positions in revolutions since start separated by commas. Example: "10,120,400,40"
+    *  Description: Read how many rotations each of the robot's wheels have made
 
 
 ## Tutorials
