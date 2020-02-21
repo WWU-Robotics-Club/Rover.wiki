@@ -45,8 +45,12 @@ ROS Melodic with python 3:
 - https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html
 ROS web tools
 - http://robotwebtools.org/
+- https://github.com/RobotWebTools/rosbridge_suite
 - http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality
 - https://msadowski.github.io/ros-web-tutorial-pt1/
+Testing:
+- http://wiki.ros.org/rostest
+- Example: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosbridge_library/test/internal
 
 ## Command line arduino programming
 - https://askubuntu.com/questions/741760/is-it-possible-to-turn-off-a-specific-usb-port-so-it-doesnt-accept-any-device
