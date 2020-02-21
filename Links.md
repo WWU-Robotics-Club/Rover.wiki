@@ -49,8 +49,9 @@ ROS web tools
 - http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality
 - https://msadowski.github.io/ros-web-tutorial-pt1/
 - http://iguanatronics.com/simple-tutorial-on-rosbridge-and-roslibjs/
-- rosbridge_server file with parameters: http://iguanatronics.com/simple-tutorial-on-rosbridge-and-roslibjs/
-- file that exposes parts of the rosapi
+- file that exposes parts of the rosapi: https://github.com/RobotWebTools/rosbridge_suite/blob/develop/rosapi/scripts/rosapi_node
+- rosbridge_server parameters: https://github.com/RobotWebTools/rosbridge_suite/blob/develop/rosbridge_server/launch/rosbridge_websocket.launch
+- Issue that mentions parameters a bit: https://github.com/RobotWebTools/rosbridge_suite/issues/336
 Testing:
 - http://wiki.ros.org/rostest
 - Example: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosbridge_library/test/internal
