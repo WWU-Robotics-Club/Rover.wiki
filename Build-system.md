@@ -15,6 +15,14 @@ Arduino programming is done with [PlatformIO](https://docs.platformio.org/en/lat
 
 To upload to Teensy from command line using the Arduino tools would require installing the [Arduino CLI](https://github.com/arduino/arduino-cli), [AVR gcc packages], and setting up [Make](https://github.com/PaulStoffregen/cores/blob/master/teensy3/Makefile), and the [Teensyloader CLI](https://www.pjrc.com/teensy/loader_cli.html). Unit testing would be even more work to set up.
 
+**Troubleshooting:**
+
+- Potentially helpful for PlatformIO USB related errors on windows: https://forum.pjrc.com/threads/40632?p=126667&viewfull=1#post126667
+- Linux USB errors. Most are caused by permissions issues. Some of this stuff is done in the install.sh script.
+    - Shouldn't be needed with PlatformIO but try installing the teensy udev rules from here: https://www.pjrc.com/teensy/td_download.html
+    - Try the steps in the Arduino Linux setup section: https://www.arduino.cc/en/Guide/Linux#toc6
+    - If using a virtual machine, you will have to give it access to USB ports. View available usb devices with `lsusb`
+
 ## Updating the GitLab docker image
 
 The docker [container registry](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/container_registry) image should be updated when changes are made to the dockerfile.
