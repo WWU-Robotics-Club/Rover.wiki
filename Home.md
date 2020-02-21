@@ -10,6 +10,7 @@ Welcome to the Rover wiki!
 - [Build system](Build-system)
 - [Docker](Docker)
 - [ROS](ROS)
+- [Web-interface](Web-interface)
 ### Hardware
 - [Battery systems](Battery-Systems)
 - [Motors and motor controller](Motors)
