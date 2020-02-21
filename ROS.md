@@ -12,10 +12,14 @@ The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/
 - [IntelRealsense](https://github.com/IntelRealSense/realsense-ros) - Connects to the T265 camera. Says it supports ROS Kinetic but seems to work on Melodic.
 - [rosserial](https://github.com/ros-drivers/rosserial) - Connects to any nodes running on microcontrollers over USB.
 
+## Startup
+
+todo: talk about roslaunch
+
 ## Nodes
 
 *  navigation
-*  realsense
+*  realsense: provided by the realsense-ros package
 *  wheels
 
 ## Topics
@@ -30,7 +34,6 @@ The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/
     *  Subscriber: navigation
     *  Message type: String of 4 positions in revolutions since start separated by commas. Example: "10,120,400,40"
     *  Description: Read how many rotations each of the robot's wheels have made
-
 
 ## Tutorials
 
