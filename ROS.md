@@ -12,6 +12,24 @@ The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/
 - [IntelRealsense](https://github.com/IntelRealSense/realsense-ros) - Connects to the T265 camera. Says it supports ROS Kinetic but seems to work on Melodic.
 - [rosserial](https://github.com/ros-drivers/rosserial) - Connects to any nodes running on microcontrollers over USB.
 
+## Nodes
+
+*  navigation
+*  realsense
+*  wheels
+
+## Topics
+
+*  wheel_velocity
+  *  publisher: navigation
+  *  subscriber: wheels
+  *  type: String of 4 velocities in revolutions/s separated by commas. Example: "1.0,3.4,0.9,3.2"
+*  wheel_position
+  *  publisher: wheels
+  *  subscriber: navigation
+  *  type: String of 4 positions in revolutions since start separated by commas. Example: "10,120,400,40"
+
+
 ## Tutorials
 
 ### [Servo Controller](http://wiki.ros.org/rosserial_arduino/Tutorials/Servo%20Controller)
