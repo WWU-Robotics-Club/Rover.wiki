@@ -18,7 +18,7 @@ The GitLab runner on the rover has the "rover_remote" tag and uses a [shell exec
 
 Arduino programming is done with [PlatformIO](https://docs.platformio.org/en/latest/) because it is easy to use from the command line and automates a lot of setup. Any Arduino code can be ported to PlatformIO by changing the folder structure a little and adding a platformio.ini file. See the [motor controller repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for an example. From the command line the code can be compiled and uploaded by installing PlatformIO and running `platformio run --target upload`. It also supports easy [unit testing](https://docs.platformio.org/en/latest/plus/unit-testing.html), even on a host machine.
 
-To upload to Teensy from command line using the Arduino tools would require installing the [Arduino CLI](https://github.com/arduino/arduino-cli), [AVR gcc packages], and setting up [Make](https://github.com/PaulStoffregen/cores/blob/master/teensy3/Makefile), and the [Teensyloader CLI](https://www.pjrc.com/teensy/loader_cli.html). Unit testing would be even more work to set up.
+To upload to Teensy from command line using the Arduino tools would require installing the [Arduino CLI](https://github.com/arduino/arduino-cli), [gcc packages](pjrc.com/teensy/gcc.html), and setting up [Make](https://github.com/PaulStoffregen/cores/blob/master/teensy3/Makefile), and the [Teensyloader CLI](https://www.pjrc.com/teensy/loader_cli.html). Unit testing would be even more work to set up.
 
 **Troubleshooting:**
 
