@@ -1,7 +1,21 @@
-The motors that came with the kit had these specifications:
+The encoder motors that came with the kit had these specifications:
 <details>
-<summary>Motor specifications image</summary>
+<summary>Encoder motor specifications</summary>
 ![motor](uploads/c1464a1f83d70741f81577e955b1e512/motor.png)
+- PH2.0 6pin connector
+- DC motor
+    - Rated rpm: 330rpm
+    - Rated voltage: 12V
+    - Rated power: 4.8W
+    - Rated current: 360mA
+    - Rated torque: 1.0kgf*cm
+    - Gear reduction ratio: 1:30
+    - Stall current: 2.8A
+    - Stall torque 10kgf*cm
+- AB phase quadrature encoder
+    - Hall sensors
+    - "Wire speed": 360 cycles revolution on each phase
+    - Supply power: 5V
 </details>
 
 The motor has a quadrature encoder connected to the the A and B outputs. By "Wire speed: 360" it means that each phase of the quadrature encoder cycles 360 times per revolution.
