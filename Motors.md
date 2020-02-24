@@ -1,3 +1,5 @@
+## Hardware
+
 The encoder motors that came with the kit had these specifications:
 
 - PH2.0 6pin connector
@@ -40,11 +42,20 @@ Once the parts were selected, the circuit was designed in KiCAD. The design is f
 
 After the schematic was made, we made the PCB layout and had it fabricated by [JLCPCB](https://jlcpcb.com/). SparkFun has a good basic [tutorial on how to use KiCAD](https://learn.sparkfun.com/tutorials/beginners-guide-to-kicad/introduction). Beyond what is covered in the tutorial, I used an [online trace width calculator](https://www.4pcb.com/trace-width-calculator.html) to make sure the traces could handle the current. Trace widths are set by assigning classes to nets in KiCAD under File > Board Setup > Design Rules > Net Classes. I also created new symbols for the T6612 breakout boards and motor connectors using the Symbol Editor, and made footprints for them in the Footprint Editor using the footprint wizard. 
 
+<details>
+<summary>PCB design</summary>
 ![driver-PCB](uploads/b36ed0409e313358fca0b60984215536/driver-PCB.png)
+</details>
 
 The circuit board schematics and pcb are available [here](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/tree/master/Schematics/motor-driver).
 
-The Teensy also runs PID control loops to keep the motor running at the desired speed. See the [ROS-motor-driver repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for the code. 
+## Driver software
+
+The Teensy runs software that controls motor speed, motor position, and communicates with ROS with rosserial.
+
+The Teensy runs PID control loops to keep the motor running at the desired speed. See the [ROS-motor-driver repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for the code. 
+
+
 <details>
 <summary>Example of driving one motor with PID control</summary>
 
