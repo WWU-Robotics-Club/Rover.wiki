@@ -20,7 +20,7 @@ The encoder motors that came with the kit had these specifications:
 ![motor](uploads/c1464a1f83d70741f81577e955b1e512/motor.png)
 </details>
 
-The quadrature encoder outputs two a square waves, one on the A output and one shifted 90 degrees on the B outputs. Depending on which rising or falling edge comes first, the directing can be determined. In this case each output cycles 360 times per revolution. With a 4x decoder that counts rising and falling edges of each phase, it will count 1440 times per revolution.
+The quadrature encoder outputs two square waves, one on the A output and one shifted 90 degrees on the B outputs. Depending on which rising or falling edge comes first, the directing can be determined. In this case each output cycles 360 times per revolution. With a 4x decoder that counts rising and falling edges of each phase, it will count 1440 times per revolution.
 
 For the motor driver, we picked [TB6612FNG breakout boards](https://learn.sparkfun.com/tutorials/tb6612fng-hookup-guide) because they are readily available and their specifications are a nice fit for the motors. Each chip can drive two motors. [Specifications](sparkfun.com/datasheets/Robotics/TB6612FNG.pdf):
 
