@@ -1,13 +1,18 @@
-This project's build system is based on the Continuous Integration and Continuous Delivery concepts. There are no large updates. Everything is updated incrementally and put into production (on the robot) as soon as possible.
-This image shows the general process:
+This project's build system is based on the Continuous Integration (CI) and Continuous Delivery (CD) concepts. There are no large updates. Instead, everything is updated incrementally and put into production (on the robot) as soon as possible.
+
+The entire process is managed by GitLab. GitLab markets themselves as a "complete DevOps platfom" and a "complete CI/CD toolchain in a single application." The Computer Science Department provides a GitLab server for students to use for free. We use it to host our source code, track issues, host documentation, and manage CI/CD. One alternative to GitLab is GitHub combined with a Travis CI or Jenkins build server.
+
+This image shows the general CI/CD process:
 
 ![build-system](uploads/16cf56cdbea2ed6ecc1671adc9464c78/build-system.png)
 
-After pushing a change to GitLab, it will run any pipelines/jobs defined in the [gitlab-ci.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/master/.gitlab-ci.yml) file [documentation](https://docs.gitlab.com/ee/ci/yaml/). Each job in a stage must complete (unless it has the allow_failure parameter) before the next stage starts. Which "runner" or machine the jobs run on is determined by the tags they have. In this case, the GitLab runner on the rover has the "rover_remote" tag. 
+After pushing a change to the git repository on GitLab, it will run any pipelines/jobs defined in the [gitlab-ci.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/master/.gitlab-ci.yml) file [documentation](https://docs.gitlab.com/ee/ci/yaml/). Each job in a stage must complete (unless it has the allow_failure parameter) before the next stage starts. 
 
-The shared CS department runner has the docker tag and is a [docker executor](https://docs.gitlab.com/runner/executors/docker.html), meaning all the commands run in it are done in a docker container. The docker image it uses is set by the image: line at the top if the gitlab-ci.yml file. In this case, it uses an image hosted on GitLab's [container registry](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/container_registry) and currently needs to be [manually updated](Build-system#updating-the-gitlab-docker-image) because docker-in-docker is disabled on the CS department runner and would be fairly time consuming for the rover runner to upload.
+The first stage is Analysis which checks that the code is formatted nicely and doesn't have any obvious problems like an undeclared variable being used. Next, the Build stage compiles all the code and makes sure there aren't any compiler errors. Then the Test stage will run any unit tests on the code and make sure the changes didn't break anything. Finally, the Deploy stage copies the code to the robot and starts it.
 
-The rover runner uses a [shell executor](https://docs.gitlab.com/runner/executors/shell.html). The two main things the rover runner needs to do to update are rebuild/restart its docker image(s) and program any microcontrollers. The [docker configuration](Docker) handles which containers to start and what scripts to run when they start. See the [ROS page](ROS) for how the ROS startup works.
+Which "runner" or computer the jobs run on is determined by the tags they have. The CS department provides a runner with the "docker" tag and is a [docker executor](https://docs.gitlab.com/runner/executors/docker.html), meaning all the commands run in it are done in a docker container. The docker image it uses is set by the `image:` line at the top if the gitlab-ci.yml file. In this case, it uses an image hosted on GitLab's [container registry](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/container_registry) and currently needs to be [manually updated](Build-system#updating-the-gitlab-docker-image) because docker-in-docker is disabled on the CS department runner and would be fairly time consuming for the rover runner to upload.
+
+The GitLab runner on the rover has the "rover_remote" tag and uses a [shell executor](https://docs.gitlab.com/runner/executors/shell.html). The two main things the rover runner needs to do when updating are rebuild/restart its docker image(s) and program any microcontrollers. The [docker configuration](Docker) handles which containers to start and what scripts to run when they start. See the [ROS page](ROS) for how the ROS startup works.
 
 ## Microcontroller programming
 
