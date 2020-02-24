@@ -28,7 +28,7 @@ For the motor driver, we picked [TB6612FNG breakout boards](https://learn.sparkf
 - Output current on both channels: 0.9A max continuous, 3.2A max pulse
 - Output current on only 1 channel: 1.2A max continuous, 3.2A max pulse
 - Logic supply voltage (VCC): 3.3V-5V recommended, 6V max
-- Max switching requency: 100kHz
+- Max switching frequency: 100kHz
 
 They use MOSFETs so they are efficient compared to some other motor driver chips like the popular LN298N that have a large voltage drop from supply to motor. For each of the two motors it can drive, the driver has two inputs to control motor direction and braking (see previous link) and a PWM input to control speed.
 
