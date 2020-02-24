@@ -6,7 +6,7 @@ This image shows the general CI/CD process:
 
 ![build-system](uploads/16cf56cdbea2ed6ecc1671adc9464c78/build-system.png)
 
-After pushing a change to the git repository on GitLab, it will run any pipelines/jobs defined in the [gitlab-ci.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/master/.gitlab-ci.yml) file [documentation](https://docs.gitlab.com/ee/ci/yaml/). Each job in a stage must complete (unless it has the allow_failure parameter) before the next stage starts. 
+After pushing a change to the git repository on GitLab, it will run any pipelines/jobs defined in the [gitlab-ci.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/master/.gitlab-ci.yml) file ([documentation](https://docs.gitlab.com/ee/ci/yaml/)). Each job in a stage must complete (unless it has the allow_failure parameter) before the next stage starts. 
 
 The first stage is Analysis which checks that the code is formatted nicely and doesn't have any obvious problems like an undeclared variable being used. Next, the Build stage compiles all the code and makes sure there aren't any compiler errors. Then the Test stage will run any unit tests on the code and make sure the changes didn't break anything. Finally, the Deploy stage copies the code to the robot and starts it.
 
