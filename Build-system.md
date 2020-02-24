@@ -1,6 +1,6 @@
 This project's build system is based on the Continuous Integration (CI) and Continuous Delivery (CD) concepts. There are no large updates. Instead, everything is updated incrementally and put into production (on the robot) as soon as possible.
 
-The entire process is managed by GitLab. GitLab markets themselves as a "complete DevOps platfom" and a "complete CI/CD toolchain in a single application." The Computer Science Department provides a GitLab server for students to use for free. We use it to host our source code, track issues, host documentation, and manage CI/CD. One alternative to GitLab is GitHub combined with a Travis CI or Jenkins build server.
+The entire process is managed by GitLab. GitLab markets themselves as a "complete DevOps platfom" and a "complete CI/CD toolchain in a single application." The Computer Science Department provides a GitLab server for students to use for free. We use it to host our source code, track issues, host documentation, and manage CI/CD. One alternative to GitLab is GitHub combined with a Travis CI or Jenkins build server. Travis CI is expensive and Jenkins setup was a huge time sink so we went with GitLab.
 
 This image shows the general CI/CD process:
 
