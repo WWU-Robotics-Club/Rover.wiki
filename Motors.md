@@ -2,6 +2,7 @@ The encoder motors that came with the kit had these specifications:
 <details>
 <summary>Encoder motor specifications</summary>
 ![motor](uploads/c1464a1f83d70741f81577e955b1e512/motor.png)
+
 - PH2.0 6pin connector
 - DC motor
     - Rated rpm: 330rpm
