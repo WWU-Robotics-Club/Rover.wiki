@@ -13,7 +13,7 @@ The encoder motors that came with the kit had these specifications:
 - AB phase quadrature encoder
     - Hall sensors
     - "Wire speed": 360 cycles per revolution on each phase
-    - Supply power: 5V
+    - Supply voltage: 5V
 
 <details>
 <summary>Encoder motor specs and pinout image</summary>
