@@ -1,7 +1,4 @@
 The encoder motors that came with the kit had these specifications:
-<details>
-<summary>Encoder motor specifications</summary>
-![motor](uploads/c1464a1f83d70741f81577e955b1e512/motor.png)
 
 - PH2.0 6pin connector
 - DC motor
@@ -17,13 +14,37 @@ The encoder motors that came with the kit had these specifications:
     - Hall sensors
     - "Wire speed": 360 cycles per revolution on each phase
     - Supply power: 5V
+
+<details>
+<summary>Encoder motor specs and pinout image</summary>
+![motor](uploads/c1464a1f83d70741f81577e955b1e512/motor.png)
 </details>
 
-The motor has a quadrature encoder connected to the the A and B outputs. By "Wire speed: 360" it means that each phase of the quadrature encoder cycles 360 times per revolution.
+The quadrature encoder outputs two a square waves, one on the A output and one shifted 90 degrees on the B outputs. Depending on which rising or falling edge comes first, the directing can be determined. In this case each output cycles 360 times per revolution. With a 4x decoder that counts rising and falling edges of each phase, it will count 1440 times per revolution.
 
-For the motor driver, we used [TB6612FNG breakout boards](https://learn.sparkfun.com/tutorials/tb6612fng-hookup-guide). Each chip can drive two motors at 1A. They use MOSFETs so they are efficient compared to some other motor driver chips like the LN298N. The driver has two inputs to control motor direction and braking (see previous link) and a pwm input to control speed.
+For the motor driver, we picked [TB6612FNG breakout boards](https://learn.sparkfun.com/tutorials/tb6612fng-hookup-guide) because they are readily available and their specifications are a nice fit for the motors. Each chip can drive two motors. [Specifications](sparkfun.com/datasheets/Robotics/TB6612FNG.pdf):
 
-To read the encoders and control the motors, the [Teensy 3.2](https://www.pjrc.com/teensy/teensy31.html) has some nice features. It is much faster than an Arduino and supports hardware interrupts on all pins. That means it doesn't have to constantly poll if each encoder output is high or low. The [PJRC Encoder library](https://www.pjrc.com/teensy/td_libs_Encoder.html) supports doing this and has good documentation on how quadrature encoders work. The Teensy also runs the PID controls. See the [ROS-motor-driver repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for the code. 
+- Power supply voltage: 2.5V-13.5V recommended , 15V max
+- Output current on both channels: 0.9A max continuous, 3.2A max pulse
+- Output current on only 1 channel: 1.2A max continuous, 3.2A max pulse
+- Logic supply voltage (VCC): 3.3V-5V recommended, 6V max
+- Max switching requency: 100kHz
+
+They use MOSFETs so they are efficient compared to some other motor driver chips like the popular LN298N that have a large voltage drop from supply to motor. For each of the two motors it can drive, the driver has two inputs to control motor direction and braking (see previous link) and a PWM input to control speed.
+
+To read the encoders and control the motors, the [Teensy 3.2](https://www.pjrc.com/teensy/teensy31.html) has some nice features. It has a 32bit processor running at 72mHz, compared to most Arduinos which have 8 bit processors running at 16mHz. The Teensy also supports hardware interrupts on all pins, making it more useful for reading encoders. Hardware interrupts mean it doesn't have to constantly poll if each encoder output is high or low. The [PJRC Encoder library](https://www.pjrc.com/teensy/td_libs_Encoder.html) supports doing this and has good documentation on how quadrature encoders work.
+
+Once the parts were selected, the circuit was designed in KiCAD. The design is fairly simple because we are using breakout boards instead of surface mount chips. For the most part, it didn't matter which pins to connect the drivers to on the Teensy. One exception is that all the driver PWM inputs were connected to pins that shared the same [PWM timer](https://www.pjrc.com/teensy/td_pulse.html#frequency). This way, changing the PWM frequency for one motor would change it for all of them. Finally, several decoupling capacitors were added to help prevent any voltage spikes caused by the motors.
+
+![driver-schematic](uploads/79753d1f227a100c9d85e5e8154c8c5e/driver-schematic.png)
+
+After the schematic was made, we made the PCB layout and had it fabricated by [JLCPCB](https://jlcpcb.com/). SparkFun has a good basic [tutorial on how to use KiCAD](https://learn.sparkfun.com/tutorials/beginners-guide-to-kicad/introduction). Beyond what is covered in the tutorial, I used an [online trace width calculator](https://www.4pcb.com/trace-width-calculator.html) to make sure the traces could handle the current. Trace widths are set by assigning classes to nets in KiCAD under File > Board Setup > Design Rules > Net Classes. I also created new symbols for the T6612 breakout boards and motor connectors using the Symbol Editor, and made footprints for them in the Footprint Editor using the footprint wizard. 
+
+![driver-PCB](uploads/b36ed0409e313358fca0b60984215536/driver-PCB.png)
+
+The circuit board schematics and pcb are available [here](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/tree/master/Schematics/motor-driver).
+
+The Teensy also runs PID control loops to keep the motor running at the desired speed. See the [ROS-motor-driver repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for the code. 
 <details>
 <summary>Example of driving one motor with PID control</summary>
 
@@ -103,5 +124,3 @@ void writeSpeed(float speed) {
 ```
 
 </details>
-
-The circuit board schematics and pcb are available [here](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/tree/master/Schematics/motor-driver).
