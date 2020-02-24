@@ -51,7 +51,9 @@ The circuit board schematics and pcb are available [here](https://gitlab.cs.wall
 
 ## Driver software
 
-The Teensy runs software that controls motor speed, motor position, and communicates with ROS with rosserial.
+The Teensy runs software that controls motor speed, motor position, and communication. The first main part of it is the Motor class, which has everything needed to control one motor. The main ROS-motor-control.cpp file creates four instances of this class to coordinate all four motors. It also has the code to act as a rosserial node to communicate with the PC.
+
+The motor class constructor takes pin numbers for all the connected motor and encoders.
 
 The Teensy runs PID control loops to keep the motor running at the desired speed. See the [ROS-motor-driver repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for the code. 
 
