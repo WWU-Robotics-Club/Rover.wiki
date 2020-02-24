@@ -15,7 +15,7 @@ The encoder motors that came with the kit had these specifications:
     - Stall torque 10kgf*cm
 - AB phase quadrature encoder
     - Hall sensors
-    - "Wire speed": 360 cycles revolution on each phase
+    - "Wire speed": 360 cycles per revolution on each phase
     - Supply power: 5V
 </details>
 
