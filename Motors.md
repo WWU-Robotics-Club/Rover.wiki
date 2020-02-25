@@ -51,15 +51,17 @@ The circuit board schematics and pcb are available [here](https://gitlab.cs.wall
 
 ## Driver software
 
-The Teensy runs software that controls motor speed, motor position, and communication. The first main part of it is the Motor class, which has everything needed to control one motor. The main ROS-motor-control.cpp file creates four instances of this class to coordinate all four motors. It also has the code to act as a rosserial node to communicate with the PC.
+The code that runs on the Teensy is set up as a PlatformIO project, as talked about in the [build system](Build system) section. The Teensy runs software that controls motor speed, motor position, and communication. Everything used to control a motor is in the Motor class. It has [PID control](https://en.wikipedia.org/wiki/PID_controller) to continuously adjust the power going to the motor to keep it at the right speed. The main ROS-motor-control.cpp file creates four instances of this class to coordinate all four motors. It also has the code to act as a rosserial node to communicate with the PC. See the [ROS](ROS) section for an explanation of rosserial. See the [ROS-motor-control repository](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for all the code.
 
-The motor class constructor takes pin numbers for all the connected motor and encoders.
+The motor class constructor takes pin numbers for all the connected motor and encoders, and creates the PID and Encoder objects. The PID class is from the [pid_v1 library](https://github.com/br3ttb/Arduino-PID-Library/). When creating a PID instance, the PID constructor is passed pointers to the input, output, setpoint variables. Later when we want to run calculations, the code just has to call the pid->update() function and it updates the output variable. The Encoder class constructor is passed the pin numbers the encoder A and B outputs are connected to. When the Motor init() function is called, the pin modes of the pins connected to the motor driver are set and the motor driver is enabled.
 
-The Teensy runs PID control loops to keep the motor running at the desired speed. See the [ROS-motor-driver repo](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control) for the code. 
+The main code initializes the motors and ROS communication, and then runs a loop that constantly checks for new commands from ROS and updates the motors. The loop calls the update() function of each Motor instance. The update function calculates velocity based on the current and previous Encoder position and elapsed time. Then it sets the "input" variable to current velocity and calls the PID update() function. Then it calls the Motor write() function to set the motor driver speed to the PID output. 
 
+When a new command from ROS is received, the PID setpoint is set to the new desired speed. An alternative way to set the speed when testing is using an RC transmitter and receiver. The receiver outputs a PPM (Pulse Position Modulation) signal with a series of pulses corresponding to different channels. The Teensy measures the length of each pulse using the [PulsePosition library](https://www.pjrc.com/teensy/td_libs_PulsePosition.html) and sets the motor speeds accordingly. This code is available on the [ROS-motor-control rc-control](https://gitlab.cs.wallawalla.edu/robotics-club/ROS-motor-control/tree/rc-control/) branch.
 
 <details>
 <summary>Example of driving one motor with PID control</summary>
+Arduino code:
 
 ```
 // https://www.pjrc.com/teensy/td_libs_Encoder.html
