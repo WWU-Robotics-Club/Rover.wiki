@@ -21,6 +21,7 @@ Sensors:
 
 Electronics:
 * 12V buck boost converter https://www.aliexpress.com/item/32247327382.html
+* 8.5V-48V to 10-50V 8A boost converter: https://www.aliexpress.com/item/32790779943.html
 * 5.3V buck converter and current/voltage sensor https://www.aliexpress.com/item/32776323415.html
 * TB6612 motor drivers https://www.aliexpress.com/item/32903346167.html
 * L298n motor drivers https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/
