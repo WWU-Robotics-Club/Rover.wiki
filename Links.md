@@ -55,6 +55,8 @@ ROS web tools
 Testing:
 - http://wiki.ros.org/rostest
 - Example: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosbridge_library/test/internal
+- good forum question: https://answers.ros.org/question/94526/any-good-examples-of-ros-unittests/?answer=94561?answer=94561#post-id-94561
+- more examples: https://github.com/ros/ros_tutorials/tree/hydro-devel/rospy_tutorials/test
 
 ## Command line arduino programming
 - https://askubuntu.com/questions/741760/is-it-possible-to-turn-off-a-specific-usb-port-so-it-doesnt-accept-any-device
