@@ -52,6 +52,7 @@ ROS web tools
 - file that exposes parts of the rosapi: https://github.com/RobotWebTools/rosbridge_suite/blob/develop/rosapi/scripts/rosapi_node
 - rosbridge_server parameters: https://github.com/RobotWebTools/rosbridge_suite/blob/develop/rosbridge_server/launch/rosbridge_websocket.launch
 - Issue that mentions parameters a bit: https://github.com/RobotWebTools/rosbridge_suite/issues/336
+- more on the parameters: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosapi
 Testing:
 - http://wiki.ros.org/rostest
 - Example: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosbridge_library/test/internal
