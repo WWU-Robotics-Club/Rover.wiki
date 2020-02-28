@@ -2,3 +2,10 @@ One of the stretch goals for this project is to create a web interface. Besides 
 
 Here is one way of doing this: Using docker-compose, we can easily start a web server that runs on the rover. The web server and rosbridge can be secured using a self-signed certificate, which will cause warnings in the browser, but still be secure. The web server would have a login system to only give authorized users access. Because the rover is connected to the university network it would be inaccessible to the outside world. The robot would have dynamic DNS set up to point a domain name to its local IP. Anyone who puts goes to that domain name (like robot.example.com) and is on the university network would be able to view the website.
 
+## Node.js
+
+Runs everything in the `node` folder in a docker container made from the official Node.js image. Their setup instructions are [available on GitHub](https://github.com/nodejs/docker-node#how-to-use-this-image).
+
+docker-compose mounts a volume so everything in the `node` folder is available in the container in the `/home/node/app` folder. NodeJS or npm depend on the libssl-dev package which conflicts with the libssl1.0-dev package ROS uses so you have to do all your nodejs/npm stuff in the docker container. Get a sh terminal to the container by running `sudo docker-compose run webserver sh`.
+
+Package created with `npm init`
