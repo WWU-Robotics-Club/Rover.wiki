@@ -9,3 +9,7 @@ Runs everything in the `node` folder in a docker container made from the officia
 docker-compose mounts a volume so everything in the `node` folder is available in the container in the `/home/node/app` folder. NodeJS or npm depend on the libssl-dev package which conflicts with the libssl1.0-dev package ROS uses so you have to do all your nodejs/npm stuff in the docker container. Get a sh terminal to the container by running `sudo docker-compose run webserver sh`.
 
 Package created with `npm init`
+
+## nginx
+
+https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose
