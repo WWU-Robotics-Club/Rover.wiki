@@ -27,6 +27,9 @@ Potentially useful links
 - https://dev.to/lasatadevi/docker-cmd-vs-entrypoint-34e0
 - http://wiki.ros.org/docker/Tutorials
 
+## NodeJS
+- https://github.com/nodejs/docker-node#create-a-dockerfile-in-your-nodejs-app-project
+
 ###  Code examples
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
 - https://github.com/nasa-jpl/open-source-rover/tree/master/Software
