@@ -18,11 +18,12 @@
 6. (Optional) Set up DNS forwarding to more easily access the robot's local ip
 
 ### Local IP DNS forwarding
+1. Enable DNS for your domain and add the DNS record you want to be updated. [namecheap's instructions](https://www.namecheap.com/support/knowledgebase/article.aspx/36/11/how-do-i-start-using-dynamic-dns)
 1. Install ddclient `sudo apt-get install ddclient -y`
-2. Enter the configuration if you know it ([namecheap's example](https://www.namecheap.com/support/knowledgebase/article.aspx/583/11/how-do-i-configure-ddclient)). Guess if you don't know.
-3. Edit the configuration file `sudo nano /etc/ddclient.conf`. Edit most fields to match instructions from your dns provider, there are a lot of tutorials for this so I'll skip that. To make it use the local ip, the "use" line should be `use if, if=wlp1s0` or similar. This makes check the wifi interface's ip instead of getting the public ip by asking some website. View available interfaces with the `ifconfig` command.
-4. Restart ddclient `sudo /etc/init.d/ddclient restart`
-5. Hopefully you should be able to access the website at your.domain.com:8080 or similar when you are on the same network.
+1. Enter the configuration if you know it ([namecheap's example](https://www.namecheap.com/support/knowledgebase/article.aspx/583/11/how-do-i-configure-ddclient)). Guess if you don't know.
+1. Edit the configuration file `sudo nano /etc/ddclient.conf`. Edit most fields to match instructions from your dns provider, there are a lot of tutorials for this so I'll skip that. To make it use the local ip, the "use" line should be `use if, if=wlp1s0` or similar. This makes check the wifi interface's ip instead of getting the public ip by asking some website. View available interfaces with the `ifconfig` command.
+1. Restart ddclient `sudo /etc/init.d/ddclient restart`
+1. Hopefully you should be able to access the website at your.domain.com:8080 or similar when you are on the same network.
 
 
 ## Installing in Ubuntu (not docker)
