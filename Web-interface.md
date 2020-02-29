@@ -10,6 +10,8 @@ docker-compose mounts a volume so everything in the `node` folder is available i
 
 Package created with `npm init`
 
+https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker
+
 ## nginx
 
 https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose
