@@ -46,6 +46,7 @@ Potentially useful links
 ROS Melodic with python 3:
 - https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674
 - https://www.miguelalonsojr.com/blog/robotics/ros/python3/2019/08/20/ros-melodic-python-3-build.html
+
 ROS web tools
 - http://robotwebtools.org/
 - https://github.com/RobotWebTools/rosbridge_suite
@@ -56,6 +57,7 @@ ROS web tools
 - rosbridge_server parameters: https://github.com/RobotWebTools/rosbridge_suite/blob/develop/rosbridge_server/launch/rosbridge_websocket.launch
 - Issue that mentions parameters a bit: https://github.com/RobotWebTools/rosbridge_suite/issues/336
 - more on the parameters: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosapi
+
 Testing:
 - http://wiki.ros.org/rostest
 - Example: https://github.com/RobotWebTools/rosbridge_suite/tree/develop/rosbridge_library/test/internal
