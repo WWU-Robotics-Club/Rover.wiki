@@ -30,6 +30,7 @@ Potentially useful links
 
 ## NodeJS
 - https://github.com/nodejs/docker-node#create-a-dockerfile-in-your-nodejs-app-project
+- https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Tutorial_local_library_website
 
 ###  Code examples
 - https://github.com/PacktPublishing/ROS-Robotics-Projects
