@@ -26,6 +26,7 @@ Potentially useful links
 - https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
 - https://dev.to/lasatadevi/docker-cmd-vs-entrypoint-34e0
 - http://wiki.ros.org/docker/Tutorials
+- inspect docker images: https://microbadger.com/
 
 ## NodeJS
 - https://github.com/nodejs/docker-node#create-a-dockerfile-in-your-nodejs-app-project
