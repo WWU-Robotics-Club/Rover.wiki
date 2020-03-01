@@ -4,19 +4,16 @@ Here is one way of doing this: Using docker-compose, we can easily start a web s
 
 ## Node.js
 
-Runs everything in the `node` folder in a docker container made from the official Node.js image. Their setup instructions are [available on GitHub](https://github.com/nodejs/docker-node#how-to-use-this-image).
+Everything in the `node` folder is run in a docker container made from the official Node.js image. Their setup instructions are [available on GitHub](https://github.com/nodejs/docker-node#how-to-use-this-image). docker-compose mounts a volume so everything in the `node` folder is available in the container in the `/home/node/app` folder.
 
-docker-compose mounts a volume so everything in the `node` folder is available in the container in the `/home/node/app` folder. NodeJS or npm depend on the libssl-dev package which conflicts with the libssl1.0-dev package ROS uses so you have to do all your nodejs/npm stuff in the docker container. Get a sh terminal to the container by running `sudo docker-compose run webserver sh`.
-
-Package created with `npm init`
-
-https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker
+The Node.js package setup was done following [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker). If you need to run npm commands, start the nodejs container and get a terminal to it by running `sudo docker-compose run nodejs sh`. npm and ROS conflict so you have to do all your npm stuff in the docker container.
 
 ## nginx
 
-https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose
+nginx is a webserver that relays requests to Node.js, handles ssl encryption, and redirects http requests to https. It uses a self-signed certificate, which is not ideal because it causes browsers to show a warning but provides fairly good security. It also doesn't check what the host domain is so the website can be accessed by IP, any domain that points to its IP, or locally by going to localhost or 127.0.0.1. Many things about this aren't ideal but it works ok. [DigitalOcean provides a tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose) that was partially followed when setting this up that shows how to properly host a website with docker and nodejs. Using [certbot](https://certbot.eff.org/) to get a real certificate for a website on a local IP might be possible using a DNS authentication method if you DNS provider has a [certbot plugin](https://certbot.eff.org/docs/using.html#dns-plugins).
+
+The self-signed certificate nginx uses in this project is generated with openssl by running the generate-cert.sh script. It was set up following [this tutorial](https://medium.com/@oliver.zampieri/self-signed-ssl-reverse-proxy-with-docker-dbfc78c05b41).
 
 ## firewall
 
-`sudo ufw enable`
-`sudo ufw allow 8080`
+Be careful because mapping ports with docker seems to overrule the default ufw firewall rules. This is convenient in production but is something to be aware of when developing.  More information [here](https://askubuntu.com/questions/652556).
