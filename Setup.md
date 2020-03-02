@@ -1,7 +1,7 @@
 ## Development environment setup
 
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) or a git GUI client like [SmartGit](https://www.syntevo.com/smartgit/download/) or [SourceTree](https://www.sourcetreeapp.com/)
-2. If you haven't already, clone this repository using the GUI or by running `git clone https://gitlab.cs.wallawalla.edu/robotics-club/Rover.git`
+2. If you haven't already, clone this repository using the GUI or by running `git clone --recurse-submodules https://gitlab.cs.wallawalla.edu/robotics-club/Rover.git`
 3. [Install VSCode](https://code.visualstudio.com/download)
 4. Install some VSCode extensions. Get a list by opening the repository folder in VSCode, pressing f1, and running the `Extensions: Show Recommended Extensions` command. The most important is [PlatformIO for VSCode](https://platformio.org/install/ide?install=vscode). This is basically a different IDE for Arduino that has good command line support.
 5. Install docker. [linux](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script), [windows](https://docs.docker.com/docker-for-windows/install/)
