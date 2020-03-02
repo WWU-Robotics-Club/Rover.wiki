@@ -8,9 +8,12 @@ Everything in the `node` folder is run in a docker container made from the offic
 
 The Node.js package setup was done following [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker). If you need to run npm commands, start the nodejs container and get a terminal to it by running `sudo docker-compose run nodejs sh`. npm and ROS conflict so you have to do all your npm stuff in the docker container.
 
-Hosts a [websocket](https://github.com/websockets/ws) server.
+The key functions of node.js:
 
-[Example websocket server with authentication](https://github.com/websockets/ws/blob/master/examples/express-session-parse/index.js)
+* Host the website that allows interacting with the robot.
+* Hosts a [websocket](https://github.com/websockets/ws) server that functions as a relay to rosbridge in the ROS container. Maybe use this to require a login to connect to the websocket. See [example websocket server with authentication](https://github.com/websockets/ws/blob/master/examples/express-session-parse/index.js).
+
+[webviz.io](https://webviz.io) provides a ROS viewer that can display ROS topics and image streams. Access it at https://webviz.io/app/?rosbridge-websocket-url=wss://localhost/ws after changing `wss://localhost/ws` to whatever your ROS websocket url is.
 
 ## nginx
 
