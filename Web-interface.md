@@ -19,7 +19,7 @@ nginx is a webserver that relays requests to Node.js and handles ssl encryption.
 * Handle ssl connections
 * Redirect http and ws (port 80) to https and wss (port 433) respectively
 * Relay https requests to http://nodejs:8080
-* Relay wss (websocket) requests to http://nodejs:8081
+* Relay websocket requests to wss://<hostname>/ws to http://nodejs:8081
 
 It uses a self-signed certificate, which is not ideal because it causes browsers to show a warning but provides fairly good security. It also doesn't check what the host domain is so the website can be accessed by IP, any domain that points to its IP, or locally by going to localhost or 127.0.0.1. Many things about this aren't ideal but it works ok. [DigitalOcean provides a tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose) that was partially followed when setting this up that shows how to properly host a website with docker and nodejs. Using [certbot](https://certbot.eff.org/) to get a real certificate for a website on a local IP might be possible using a DNS authentication method if you DNS provider has a [certbot plugin](https://certbot.eff.org/docs/using.html#dns-plugins). The self-signed certificate nginx uses in this project is generated with openssl by running the generate-cert.sh script. It was set up following [this tutorial](https://medium.com/@oliver.zampieri/self-signed-ssl-reverse-proxy-with-docker-dbfc78c05b41).
 
