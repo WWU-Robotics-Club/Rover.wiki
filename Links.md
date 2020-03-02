@@ -5,6 +5,8 @@ Potentially useful links
 - http://wiki.ros.org/ROS/Tutorials
 - http://wiki.ros.org/catkin/Tutorials
 - http://wiki.ros.org/rosserial_arduino/Tutorials
+- University of Washington Robotics Capstone 2018 course tutorials: https://github.com/cse481wi18/cse481wi18/wiki
+- 2019: https://github.com/cse481wi19/cse481wi19/wiki
 
 ### Jenkins
 - https://github.com/KostyaSha/github-integration-plugin/blob/master/docs/Configuration.adoc
