@@ -42,3 +42,7 @@ It might be useful to install ROS etc. in a regular Ubuntu install.
     - Installs Arduino IDE: https://www.arduino.cc/en/guide/linux
     - Installs Teensyduino (have to manually click through installer): https://www.pjrc.com/teensy/td_download.html
 5. Go through the development environment setup section above
+
+## Troubleshooting
+
+- If docker gives an error like "Get https://registry-1.docker.io/v2/: net/http: request canceled while waiting for connection", try changing your DNS server to 8.8.8.8 and restarting.
