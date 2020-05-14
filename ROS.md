@@ -24,16 +24,31 @@ todo: talk about roslaunch
 
 ## Topics
 
-*  wheel_velocity
-    *  Publisher: navigation
-    *  Subscriber: wheels
-    *  Message type: `std_msgs/String` of 4 velocities in revolutions/s separated by commas. Example: "1.0,3.4,0.9,3.2"
-    *  Description: Set the target velocity of each of the robot's wheels
-*  wheel_position
+*  /wheels/odom_velocity
     *  Publisher: wheels
     *  Subscriber: navigation
-    *  Message type: `std_msgs/String` of 4 positions in revolutions since start separated by commas. Example: "10,120,400,40"
-    *  Description: Read how many rotations each of the robot's wheels have made
+    *  Message type: `geometry_msgs/Twist`. Message structure is roughly: {linear: {x: <xVel>, y: <yVel>, z: 0}, angular: {x: 0, y: 0, z: <rotSpeed>}}
+    *  Description: Reads the current x and y velocity in m/s and CCW rotation speed in radians/s around the z axis. Relative to local frame.
+*  /wheels/odom_position
+    *  Publisher: wheels
+    *  Subscriber: navigation
+    *  Message type: `geometry_msgs/Pose`
+    *  Description: Reads the distance the robot has traveled and rotations it has made Relative to the local frame. So if the robot traveled forward while turning left, this would show how far it had traveled and how much it had turned.
+*  /wheels/cmd_velocity
+    *  Publisher: navigation
+    *  Subscriber: wheels
+    *  Message type: `geometry_msgs/Twist`
+    *  Description: Set the target x and y velocity in m/s and CCW rotation speed in radians/s around the z axis. Relative to local frame.
+*  /wheels/cmd_move
+    *  Publisher: navigation
+    *  Subscriber: wheels
+    *  Message type: `geometry_msgs/Pose`
+    *  Description: Moves the robot relative to the local frame in m/s and rad/s. Sending another cmd_move message before the last move has completed will cancel the previous one and start the move relative to the current position.
+*  /wheels/cmd_velocity
+    *  Publisher: navigation
+    *  Subscriber: wheels
+    *  Message type: `std_msgs/Float32`
+    *  Description: Sets the max meters/s a wheel will move when executing a move command. Other wheel speeds are scaled to maintain coordination.
 
 ## Tutorials
 
