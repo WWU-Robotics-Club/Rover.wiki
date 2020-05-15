@@ -44,7 +44,7 @@ todo: talk about roslaunch
     *  Subscriber: wheels
     *  Message type: `geometry_msgs/Pose`
     *  Description: Moves the robot relative to the local frame in m/s and rad/s. Sending another cmd_move message before the last move has completed will cancel the previous one and start the move relative to the current position.
-*  /wheels/cmd_velocity
+*  /wheels/cmd_move_speed
     *  Publisher: navigation
     *  Subscriber: wheels
     *  Message type: `std_msgs/Float32`
