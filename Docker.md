@@ -4,7 +4,7 @@ The configuration is stored in a file named [Dockerfile](https://gitlab.cs.walla
 
 There are a lot of parameters that can be used to start a docker container, especially when multiple containers are running. We use [docker compose](https://docs.docker.com/compose/) to manage this. All the parameters are stored in [docker-compose.yml](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/blob/caleb/docker-compose.yml). This handles stuff like which ports are passed through and what USB ports the container will have access to. Starting everything is as simple as running `docker-compose up`.
 
-Some useful docker commands:
+Some useful docker-compose commands:
 
 *  Start everything: `sudo docker-compose up`
     *  Rebuild and start everything: `sudo docker-compose up --build`
