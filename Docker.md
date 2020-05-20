@@ -6,9 +6,20 @@ There are a lot of parameters that can be used to start a docker container, espe
 
 Some useful docker commands:
 
-[Updating the GitLab docker image](Build-system#updating-the-gitlab-docker-image)
+*  Start everything: `sudo docker-compose up`
+    *  Rebuild and start everything: `sudo docker-compose up --build`
+*  Stop everything: `sudo docker-compose down`
+*  [Updating the GitLab docker image](Build-system#updating-the-gitlab-docker-image)
+*  Get a list of containers/services and their status: `sudo docker-compose ps`
+*  Get a terminal in a running container (replace bash with sh if this doesn't work): `sudo docker-compose exec [service name] bash`
+    *  The service name (e.g. ros-master) is defined in docker-compose.yml and is different than the container names listed by `docker-compose ps`.
+    *  Replace `bash` with `sh` if this doesn't work
+    *  Or replace `bash` with any command to run in that container
+*  Start a new container and get a terminal into it: `sudo docker-compose run [service name] bash`
 
-Misc:
+
+
+Misc docker commands:
 ```
 # create the docker image
 sudo docker image build -t rover:1.0 .
