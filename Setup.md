@@ -16,7 +16,7 @@
 4. [Register the runner](https://docs.gitlab.com/runner/register/index.html) as a shell executor and give it the rover_remote tag. Get the url and token from the repository Settings > CI/CD > Runners page.
 5. Add `gitlab-runner` user to `docker` group with `sudo usermod -aG docker gitlab-runner`. See [Building Docker images with GitLab](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html#use-shell-executor).
 6. (Optional) Set up DNS forwarding to more easily access the robot's local ip
-7. (optional) [enable ssh](https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/) to remotely access the PC
+7. (Optional) [enable ssh](https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/) to remotely access the PC
 
 ### Local IP DNS forwarding
 1. Enable DNS for your domain and add the DNS record you want to be updated. [namecheap's instructions](https://www.namecheap.com/support/knowledgebase/article.aspx/36/11/how-do-i-start-using-dynamic-dns)
