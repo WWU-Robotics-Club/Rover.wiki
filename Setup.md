@@ -17,6 +17,13 @@
 5. Add `gitlab-runner` user to `docker` group with `sudo usermod -aG docker gitlab-runner`. See [Building Docker images with GitLab](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html#use-shell-executor).
 6. (Optional) Set up DNS forwarding to more easily access the robot's local ip
 7. (Optional) [enable ssh](https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/) to remotely access the PC
+8. (If the PC can't boot due to excessive current draw on startup) Change BIOS settings to limit max power consumption.
+    - Advanced > Power and Performance > CPU - Power Management Control 
+      - Boot performance mode: Max battery (default: Max Non-Turbo Performance)
+      - HDC Control > Turbo Mode: Disabled (default: Enabled)
+      - HDC Control > CPU - Power Management Control > Configurable TDP boot mode: Down (default: Nominal)
+      - (optional, this sets max average power draw in milliwatts for normal mode) HDC Control > CPU - Power Management Control > Config TDP Configurations > Power Limit 1: (default: 20000)
+      - (optional, this sets max average power draw in milliwatts for turbo mode) HDC Control > CPU - Power Management Control > Config TDP Configurations > Power Limit 2: (default: 44000)
 
 ### Local IP DNS forwarding
 1. Enable DNS for your domain and add the DNS record you want to be updated. [namecheap's instructions](https://www.namecheap.com/support/knowledgebase/article.aspx/36/11/how-do-i-start-using-dynamic-dns)
