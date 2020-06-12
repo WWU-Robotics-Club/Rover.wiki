@@ -7,6 +7,7 @@
 5. Install docker. [linux](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script), [windows](https://docs.docker.com/docker-for-windows/install/)
 6. [Install docker compose](https://docs.docker.com/compose/install/)
 7. Run and build everything with `docker-compose up`
+8. Start coding. See [Development process](Development-process)
 
 ## Rover PC Setup
 
