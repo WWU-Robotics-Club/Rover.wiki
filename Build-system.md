@@ -14,7 +14,7 @@ GitLab has a feature that allows jobs to be run on different computers, or “ru
 
 The GitLab runner on the rover has the "rover_remote" tag and uses a [shell executor](https://docs.gitlab.com/runner/executors/shell.html), meaning it runs all its commands in a shell terminal. The two main things the rover runner needs to do when updating are rebuild/restart its docker image(s) and program any microcontrollers. The docker configuration handles which containers to start and what scripts to run when they start. See the [ROS page](ROS) for how the ROS startup works.
 
-The benefit of doing everything with docker containers is that development can be done in a near identical clone of the software environment on the robot. See the page on [Docker](Docker) for more information on how to use it.
+The benefit of doing everything with docker containers is that development can be done in a near identical clone of the software environment on the robot. An important thing to note is that the GitLab image is not automatically updated, so when changes are made to the docker configuration it needs to be manually updated. See the page on [Docker](Docker) for more information on how to use it.
 
 ## Microcontroller programming
 
@@ -29,11 +29,3 @@ To upload to Teensy from command line using the Arduino tools would require inst
     - Shouldn't be needed with PlatformIO but try installing the teensy udev rules from here: https://www.pjrc.com/teensy/td_download.html
     - Try the steps in the Arduino Linux setup section: https://www.arduino.cc/en/Guide/Linux#toc6
     - If using a virtual machine, you will have to give it access to USB ports. View available usb devices with `lsusb`
-
-## Updating the GitLab docker image
-
-The docker [container registry](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/container_registry) image should be updated when changes are made to the dockerfile.
-
-1. `docker login gitlab.cs.wallawalla.edu:5050`
-2. `docker build -t gitlab.cs.wallawalla.edu:5050/robotics-club/rover .`
-3. `docker push gitlab.cs.wallawalla.edu:5050/robotics-club/rover`
