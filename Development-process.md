@@ -1,4 +1,21 @@
-## The Process
+This page has information on the steps needed to start coding, as well as suggestions on how to manage the project, use git, and keep the code style consistent.
+
+## Making a change
+
+Here are instructions for making a simple change to the ROS code and testing it. Say creating a ROS node and publishing "Hello world" to a ROS topic. Note that depending on the version of this repository you are using these files may already be there, but this describes how it was done.
+
+1. Set up your development environment. See (Setup)[Setup].
+2. Add the [talk.py](uploads/1b683ae330c08651115b35c19d6a7bdb/talk.py) file from the (talker/listener ROS tutorial)[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29] to the ROS/src/rover_core/src folder (the source folder of the main ROS package in this project. See (ROS)[ROS]).
+3. Edit the launch file in at ROS/src/rover_core/launch/rover.launch and add `<node pkg="rover_core" name="talker1" type="talk.py"/>`. This will run the talk.py file when ROS is started.
+4. Start the ros-master service by opening a terminal, navigating to the rover repository folder, and running `sudo docker-compose up ros-master --build`.
+    - Alternately run `sudo docker-compose up --build` to build and start all the services.
+    - The ros-master container is configured to run the start.sh script on startup, which runs `roslaunch rover_core rover.launch`, which is what starts the nodes.
+5. Open another terminal and run `sudo docker-compose exec ros-master bash` to get a terminal into that container.
+6. Run `source /opt/ros/melodic/setup.bash` and `source ROS/devel/setup.bash` to configure the environment variables needed to interact with ROS.
+7. Run `rostopic echo chatter` to print the messages talk.py is sending to the chatter topic.
+8. After making sure it works, commit the change following instructions from the sections below.
+
+## Project Management
 
 GitLab or GitHub projects (like our [Rover Project](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/-/boards/35)  support a [KanBan](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban/) type development process (alternatives include agile and waterfall). Basically, it is a way a to organize a project and keep track of work that's being done. Here is how we'll use it:
 
@@ -11,7 +28,7 @@ GitLab or GitHub projects (like our [Rover Project](https://gitlab.cs.wallawalla
     - Use comments on the issue for relevant discussion. User can be tagged (e.g. @johndoe) or other issues linked (e.g. #7)
     - When an issue is complete, put it in the review column and let someone else check and close it.
 
-## Workflow & Guidelines
+## Git Workflow & Guidelines
 
 We will use the [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). This is a way of using git to allow multiple people to work on the same git repository and lets changes be reviewed before they are added to the master branch. Here are the basics of how code gets into the master branch and some guidelines:
 
@@ -38,3 +55,4 @@ The [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-
         - Todo: summarize
     - [C++](https://gist.github.com/lefticus/10191322)
         - Todo: summarize
+- Style checkers can be added to the [Build System](Build-system) so that style is checked whenever code is pushed to GitLab.
