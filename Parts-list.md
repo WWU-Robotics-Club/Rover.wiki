@@ -1,7 +1,8 @@
 Parts list
 
 - Main components
-  - Mecanum wheel robot kit: https://www.amazon.com/gp/product/B07PRW11VR
+  - Mecanum wheel robot kit: https://www.amazon.com/gp/product/B07PRW11VR or https://www.aliexpress.com/item/4000122261137.html
+    - Spare motors: https://www.aliexpress.com/item/4000149449495.html
   - Mini-PC w/ Intel i7-8650u, Wifi+Bluetooth card, no RAM or SSD: https://www.aliexpress.com/item/33022648537.html
     - 240GB mSATA SSD: https://www.amazon.com/gp/product/B0754KCV6X
     - 16GB DDR4 SODIMM RAM: https://www.amazon.com/gp/product/B074Q1P62K
@@ -15,38 +16,32 @@ Parts list
   - 3S Li-Po BMS module: https://www.aliexpress.com/item/32961705432.html
   - APM power module with 5.3V BEC for monitoring battery current and voltage: https://www.aliexpress.com/item/32776323415.html
   - XT-60 connectors: https://www.amazon.com/dp/B01ETROGP4/
+  - (maybe) Arduino Nano: https://store.arduino.cc/usa/arduino-nano
 - Sensors
   - VL53L0X laser range finders: https://www.aliexpress.com/item/32853594094.html
   - Intel RealSense T265 tracking camera: https://www.intelrealsense.com/tracking-camera-t265/
 - Motor Controller v1
+  - [PCB from commit 1c59f963](https://gitlab.cs.wallawalla.edu/robotics-club/Rover/tree/1c59f9639ea368679bd8b32e6799ca80e27606ea)
   - Teensy 3.2: https://www.pjrc.com/store/teensy32.html
   - TB6612 motor drivers: https://www.aliexpress.com/item/32903346167.html
+  - Male and female 2.54mm (0.1in) pitch header pins
 - Motor Controller v2
+  - PCB from latest commits
   - Teensy 4.0: https://www.pjrc.com/store/teensy40.html
-  - 
-List of parts we have (incomplete):
+  - 10x 12.5mm pogo pins (for connecting to pads under the Teensy): https://www.aliexpress.com/item/33044114576.html
+  - 2x TB6612FNG: https://www.mouser.com/ProductDetail/757-TB6612FNGC8EL
+  - 2x TXS0108EPWR: https://www.mouser.com/ProductDetail/595-TXS0108EPWR
+  - 2x 25V 10uF 1206 ceramic capacitors: https://www.mouser.com/ProductDetail/963-TMK316BJ106KL-T
+  - 8x 25V 0.1uF 1206 ceramic capacitors: https://www.mouser.com/ProductDetail/80-C1206C104K3R
+  - 2x 47kohm 0805 resistors
+  - Male and female 2.54mm (0.1in) pitch header pins
 
-Mechanical parts:
-* Wheels: https://www.robotshop.com/en/100mm-omnidirectional-wheel-brass-bearing-rollers.html
 
-Computers/microcontrollers:
-* https://www.pjrc.com/store/teensy32.html
+Other parts we have (incomplete):
+
+* Omni wheels: https://www.robotshop.com/en/100mm-omnidirectional-wheel-brass-bearing-rollers.html
 * https://www.pjrc.com/store/teensylc.html
-* https://store.arduino.cc/usa/arduino-nano
 * https://store.arduino.cc/usa/arduino-uno-rev3
-* mini pc: https://www.aliexpress.com/item/33022648537.html
-    - Benchmarks: https://www.userbenchmark.com/UserRun/21029558 , https://www.userbenchmark.com/UserRun/21029645
-
-Sensors:
-* Laser range finders https://www.aliexpress.com/item/32853594094.html
-
-Electronics:
-* 12V buck boost converter https://www.aliexpress.com/item/32247327382.html
-* 8.5V-48V to 10-50V 8A boost converter: https://www.aliexpress.com/item/32790779943.html
-* 5.3V buck converter and current/voltage sensor https://www.aliexpress.com/item/32776323415.html
-* TB6612 motor drivers https://www.aliexpress.com/item/32903346167.html
 * L298n motor drivers https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/
 * BTS7960B motor drivers https://www.aliexpress.com/item/32647125360.html
-* 3S BMS modules https://www.aliexpress.com/item/32961705432.html  ,  https://www.aliexpress.com/item/1000005493981.html
-* 3S 4000mAh battery with XT-60 connectors
-* 12v Wireless Charging Module https://www.amazon.com/gp/product/B07VZZR4ZK/
+* 3S BMS module: https://www.aliexpress.com/item/1000005493981.html
