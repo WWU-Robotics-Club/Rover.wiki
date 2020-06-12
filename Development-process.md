@@ -2,6 +2,8 @@ This page has information on the steps needed to start coding, as well as sugges
 
 ## Making a change
 
+### ROS
+
 Here are instructions for making a simple change to the ROS code and testing it. Say creating a ROS node and publishing "Hello world" to a ROS topic. Note that depending on the version of this repository you are using these files may already be there, but this describes how it was done.
 
 1. Set up your development environment. See (Setup)[Setup].
@@ -14,6 +16,16 @@ Here are instructions for making a simple change to the ROS code and testing it.
 6. Run `source /opt/ros/melodic/setup.bash` and `source ROS/devel/setup.bash` to configure the environment variables needed to interact with ROS.
 7. Run `rostopic echo chatter` to print the messages talk.py is sending to the chatter topic.
 8. After making sure it works, commit the change following instructions from the sections below.
+
+### Arduino code
+
+Making a change to the motor driver code or other arduino code.
+
+1. Set up your development environment. See (Setup)[Setup].
+2. In VSCode, click the PlatformIO alien icon in the sidebar, click 'Open', then click 'Open project' and open the Arduino/ROS-motor-control folder.
+3. Make your changes to the code and build and upload it the Arduino or Teensy by clicking Project Tasks > env:teensy4.0 (if using the Teensy4.0) > Upload.
+4. Make sure it works and commit and push the code to the ROS-motor-control repository.
+5. ROS-motor-control is a submodule of the main Rover repository, so to have it updated there you will need to commit and push the change to the submodule version.
 
 ## Project Management
 
