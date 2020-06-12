@@ -47,7 +47,9 @@ For Teensy 3.2
 </details>
 
 Version 2 schematic (for Teensy 4.0):
-![schematic](uploads/d60d2a81c641a49e65c5c8c8d36a08aa/schematic.jpg)
+![schematic](uploads/ee3c556d57f1fe78038ef5d4baecade6/image.png)
+PCB layout:
+![image](uploads/2c4a6db1dbda4b35de33cc8387679aac/image.png)
 
 After the schematic was made, we made the PCB layout and had it fabricated by [JLCPCB](https://jlcpcb.com/). SparkFun has a good basic [tutorial on how to use KiCAD](https://learn.sparkfun.com/tutorials/beginners-guide-to-kicad/introduction). Beyond what is covered in the tutorial, I used an [online trace width calculator](https://www.4pcb.com/trace-width-calculator.html) to make sure the traces could handle the current. Trace widths are set by assigning classes to nets in KiCAD under File > Board Setup > Design Rules > Net Classes. I also created new symbols for the T6612 breakout boards and motor connectors using the Symbol Editor, and made footprints for them in the Footprint Editor using the footprint wizard. 
 
