@@ -11,7 +11,7 @@ The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/
 - rover_core - Our package.
 - [IntelRealsense](https://github.com/IntelRealSense/realsense-ros) - Connects to the T265 camera. Says it supports ROS Kinetic but seems to work on Melodic.
 - [rosserial](https://github.com/ros-drivers/rosserial) - Connects to any nodes running on microcontrollers over USB.
-- [apriltag] (https://pypi.org/project/apriltag/) - Package for detecting AprilTags
+- [apriltag](https://pypi.org/project/apriltag/) - Package for detecting AprilTags
 
 ## Startup
 
