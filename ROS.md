@@ -11,6 +11,7 @@ The `ROS` folder of this repository is a [catkin workspace](http://wiki.ros.org/
 - rover_core - Our package.
 - [IntelRealsense](https://github.com/IntelRealSense/realsense-ros) - Connects to the T265 camera. Says it supports ROS Kinetic but seems to work on Melodic.
 - [rosserial](https://github.com/ros-drivers/rosserial) - Connects to any nodes running on microcontrollers over USB.
+- [apriltag] (https://pypi.org/project/apriltag/) - Package for detecting AprilTags
 
 ## Startup
 
@@ -21,6 +22,7 @@ todo: talk about roslaunch
 *  navigation
 *  realsense: provided by the realsense-ros package
 *  wheels
+*  AprilTag
 
 ## Topics
 
@@ -49,6 +51,11 @@ todo: talk about roslaunch
     *  Subscriber: wheels
     *  Message type: `std_msgs/Float32`
     *  Description: Sets the max meters/s a wheel will move when executing a move command. Other wheel speeds are scaled to maintain coordination.
+*  /apriltag/pos
+    *  Publisher: AprilTag
+    *  Subscriber: navigation
+    *  Message type: `geometry_msgs/Pose`
+    *  Description: Reads the distance the AprilTag is relative to the robot. Translation and Rotation position is sent.
 
 ## Tutorials
 
