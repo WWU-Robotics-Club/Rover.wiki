@@ -13,7 +13,7 @@ To detect additional objects, AprilTags from the same family with a different ID
 
 [AprilRobotics](https://github.com/AprilRobotics/apriltag) has a GitHub repository provided for many pre-generated tags and more information.
 
-The official repository is listed above, but for our rover we used a different repository. The ROS package used for this is called [apriltag](https://pypi.org/project/apriltag/) which was used with the [Swatbotics](https://github.com/swatbotics/apriltag) repository. In a terminal type `pip install apriltag` to download the package.
+The official repository is listed above, but for our rover we used a different repository. The ROS package used for this is called [apriltag](https://pypi.org/project/apriltag/) which was used with the [Swatbotics](https://github.com/swatbotics/apriltag) repository. In a terminal type `pip install apriltag` to install the package.
 
 ## Topics Description
 
