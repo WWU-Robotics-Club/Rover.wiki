@@ -16,4 +16,15 @@ To detect additional objects, AprilTags from the same family with a different ID
 The official repository is listed above, but for our rover we used a different repository. The ROS package used for this is called [apriltag](https://pypi.org/project/apriltag/) which was used with the [Swatbotics](https://github.com/swatbotics/apriltag) repository. In a terminal type `pip install apriltag` to install the package.
 
 ## Topics Description
+Fisheye1 is left camera.\
+Fisheye2 is right camera.
+
+-  /camera/fisheye(1,2)/image_raw
+    -  Message Type: `sensor_msgs/Image` - [link](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)
+    *  Description: Provides the data needed to retrieve the image from the camera. 
+
+*  /camera/fisheye(1,2)/camera_info
+    *  Message Type: `sensor_msgs/CameraInfo` - [link](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)
+    *  Description: Provides the data need to retireve the intrinsics from the camera and other information.
+
 
