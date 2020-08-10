@@ -16,9 +16,10 @@
 3. [Install the GitLab runner](https://docs.gitlab.com/runner/install/linux-repository.html)
 4. [Register the runner](https://docs.gitlab.com/runner/register/index.html) as a shell executor and give it the rover_remote tag. Get the url and token from the repository Settings > CI/CD > Runners page.
 5. Add `gitlab-runner` user to `docker` group with `sudo usermod -aG docker gitlab-runner`. See [Building Docker images with GitLab](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html#use-shell-executor).
-6. (Optional) Set up DNS forwarding to more easily access the robot's local ip
-7. (Optional) [enable ssh](https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/) to remotely access the PC
-8. (If the PC can't boot due to excessive current draw on startup) Change BIOS settings to limit max power consumption.
+6. Install platformio on the GitLab runner account by running `sudo su gitlab-runner && pip install -U platformio` then restart the terminal to switch back to your normal user. Ideally all GitLab stuff should be done in Docker and changing that would be fairly straightforward. 
+7. (Optional) Set up DNS forwarding to more easily access the robot's local ip
+8. (Optional) [enable ssh](https://linuxize.com/post/how-to-enable-ssh-on-ubuntu-18-04/) to remotely access the PC
+9. (If the PC can't boot due to excessive current draw on startup) Change BIOS settings to limit max power consumption.
     - Advanced > Power and Performance > CPU - Power Management Control 
       - Boot performance mode: Max battery (default: Max Non-Turbo Performance)
       - HDC Control > Turbo Mode: Disabled (default: Enabled)
